@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LKS — Judgment Chunking Engine</title>
+<style>
+  :root{
+    --bg:#ffffff; --border:#ececec; --text:#1a1a1a; --dim:#6b7280; --faint:#9ca3af;
+    --accent:#2457c5; --accent-soft:#eef2fb; --green:#137a41; --amber:#9a6700;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--text);}
+  body{font-size:14px;line-height:1.5;display:flex;flex-direction:column;}
+  button{font-family:inherit;cursor:pointer;}
+
+  header{height:56px;flex:0 0 auto;border-bottom:1px solid var(--border);
+    display:flex;align-items:center;gap:10px;padding:0 20px;}
+  header .logo{width:32px;height:32px;border-radius:8px;background:var(--accent);
+    color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;}
+  header .name{font-weight:700;font-size:15px;}
+  header .sub{font-size:12px;color:var(--faint);}
+  header .spacer{flex:1;}
+  header #newBtn{display:none;background:#fff;border:1px solid var(--border);
+    padding:8px 16px;border-radius:9px;font-weight:600;font-size:13px;}
+
+  .content{flex:1;overflow:auto;min-height:0;}
+
+  /* ---- upload ---- */
+  .welcome{max-width:620px;margin:9vh auto;padding:0 24px;text-align:center;}
+  .welcome h1{font-size:22px;margin:0 0 6px;font-weight:700;}
+  .welcome p{color:var(--dim);margin:0 0 28px;}
+  .drop{border:1.5px dashed #d4d4d4;border-radius:14px;padding:46px 24px;background:#fcfcfc;transition:.15s;}
+  .drop.drag{border-color:var(--accent);background:var(--accent-soft);}
+  .drop .ico{font-size:36px;}
+  .drop .big{font-weight:600;margin-top:10px;}
+  .drop .hint{color:var(--faint);font-size:12.5px;margin-top:4px;}
+  .btn{display:inline-block;background:var(--accent);color:#fff;border:none;
+    padding:10px 22px;border-radius:9px;font-size:14px;font-weight:600;}
+  .btn:hover{background:#1e49a8;}
+  .chooseBtn{margin-top:18px;}
+  input[type=file]{display:none;}
+  .status{margin-top:22px;font-size:13px;color:var(--dim);min-height:20px;}
+  .spinner{width:15px;height:15px;border:2px solid #d9d9d9;border-top-color:var(--accent);
+    border-radius:50%;display:inline-block;vertical-align:-2px;margin-right:7px;animation:spin .7s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .err{color:#b42318;background:#fdecec;border:1px solid #f6cccc;padding:10px 14px;
+    border-radius:9px;margin-top:14px;font-size:13px;}
+
+  /* ---- result ---- */
+  .result{display:none;flex-direction:column;height:100%;}
+  .result.show{display:flex;}
+  .resbar{flex:0 0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    padding:14px 24px;border-bottom:1px solid var(--border);}
+  .resbar .doc{font-weight:600;font-size:15px;max-width:46vw;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis;}
+  .resbar .spacer{flex:1;}
+  .pill{font-size:12px;padding:5px 11px;border-radius:20px;background:#f3f4f6;color:var(--text);}
+  .pill.ok{background:#e7f5ec;color:var(--green);} .pill.review{background:#fdf3e2;color:var(--amber);}
+  .outbtn{border:1px solid var(--border);background:#fff;color:var(--text);
+    padding:9px 18px;border-radius:9px;font-size:13.5px;font-weight:600;
+    display:inline-flex;align-items:center;gap:7px;}
+  .outbtn:hover{background:#f5f7fb;border-color:#d3ddf3;}
+  .outbtn .g{font-size:15px;}
+  .outbtn.html .g{color:var(--accent);} .outbtn.json .g{color:var(--green);}
+  .pdfwrap{flex:1;min-height:0;background:#f3f4f6;}
+  .pdfwrap iframe{width:100%;height:100%;border:none;background:#fff;}
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">LKS</div>
+    <div>
+      <div class="name">Judgment Chunking Engine</div>
+    </div>
+    <div class="spacer"></div>
+    <button id="newBtn">+ New PDF</button>
+  </header>
+
+  <div class="content">
+    <!-- upload -->
+    <div class="welcome" id="welcome">
+      <h1>Upload a court judgment PDF</h1>
+      <p>The engine runs OCR, builds the HTML page replica, and produces the chunk JSON.</p>
+      <div class="drop" id="drop">
+        <div class="ico">📄</div>
+        <div class="big">Drag &amp; drop a PDF here</div>
+        <div class="hint">or click to choose a file</div>
+        <button class="btn chooseBtn" id="chooseBtn">Choose PDF</button>
+      </div>
+      <div class="status" id="status"></div>
+      <input type="file" id="fileInput" accept="application/pdf">
+    </div>
+
+    <!-- result: uploaded PDF + two output buttons -->
+    <div class="result" id="result">
+      <div class="resbar">
+        <span class="doc" id="docTitle"></span>
+        <span class="pill" id="statusPill"></span>
+        <span class="spacer"></span>
+        <button class="outbtn html" id="htmlBtn"><span class="g">📄</span> HTML</button>
+        <button class="outbtn json" id="jsonBtn"><span class="g">{ }</span> JSON</button>
+      </div>
+      <div class="pdfwrap">
+        <iframe id="pdfFrame" title="Uploaded PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+<script>
+const $ = s => document.querySelector(s);
+let current = null;
+
+function statusMsg(html){ $('#status').innerHTML = html || ''; }
+function escapeHtml(s){ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function showResult(item){
+  current = item;
+  $('#welcome').style.display = 'none';
+  $('#result').classList.add('show');
+  $('#newBtn').style.display = 'inline-block';
+  $('#docTitle').textContent = item.title || item.name;
+  const ok = !item.review_required;
+  $('#statusPill').className = 'pill ' + (ok ? 'ok' : 'review');
+  $('#statusPill').textContent = (item.status || '') +
+    (item.chunk_count!=null ? ` · ${item.chunk_count} chunks` : '') +
+    (item.coverage_pct!=null ? ` · ${item.coverage_pct}%` : '');
+  // show the uploaded PDF
+  $('#pdfFrame').src = item.pdf_url;
+}
+
+function resetToUpload(){
+  current = null;
+  $('#result').classList.remove('show');
+  $('#pdfFrame').src = 'about:blank';
+  $('#newBtn').style.display = 'none';
+  $('#welcome').style.display = '';
+  statusMsg('');
+}
+
+async function uploadFile(file){
+  if(!file) return;
+  if(!file.name.toLowerCase().endsWith('.pdf')){ statusMsg('<div class="err">Please choose a PDF file.</div>'); return; }
+  statusMsg(`<span class="spinner"></span>Processing <b>${escapeHtml(file.name)}</b>…`);
+  const fd = new FormData();
+  fd.append('file', file);
+  fd.append('use_llm', 'false');
+  try{
+    const r = await fetch('/api/process', {method:'POST', body:fd});
+    if(!r.ok){ const e = await r.json().catch(()=>({detail:r.statusText})); throw new Error(e.detail||'failed'); }
+    const {name} = await r.json();      // processing started in the background
+    await pollJob(name, file.name);
+  }catch(e){ showFetchError(e); }
+}
+
+function showFetchError(e){
+  const msg = String(e.message||e);
+  if(/failed to fetch|networkerror|load failed/i.test(msg)){
+    statusMsg('<div class="err">Could not reach the server. Check that it is '
+      + 'running (<code>python server.py</code>) at this address.</div>');
+  } else {
+    statusMsg(`<div class="err">Processing failed: ${escapeHtml(msg)}</div>`);
+  }
+}
+
+async function pollJob(name, filename){
+  const started = Date.now();
+  while(true){
+    await new Promise(res => setTimeout(res, 2000));
+    let job;
+    try{
+      const r = await fetch('/api/job/' + encodeURIComponent(name));
+      if(!r.ok) throw new Error('status ' + r.status);
+      job = await r.json();
+    }catch(e){ showFetchError(e); return; }   // server gone -> stop politely
+    if(job.status === 'done'){ statusMsg(''); showResult(job.summary); return; }
+    if(job.status === 'error'){ statusMsg(`<div class="err">Processing failed: ${escapeHtml(job.error||'unknown error')}</div>`); return; }
+    statusMsg(`<span class="spinner"></span>Processing <b>${escapeHtml(filename)}</b>…`);
+  }
+}
+
+// wiring
+$('#chooseBtn').onclick = () => $('#fileInput').click();
+$('#fileInput').onchange = e => uploadFile(e.target.files[0]);
+$('#newBtn').onclick = resetToUpload;
+$('#htmlBtn').onclick = () => { if(current) window.open(current.html_url, '_blank'); };
+$('#jsonBtn').onclick = () => { if(current) window.open(current.chunks_url, '_blank'); };
+
+const drop = $('#drop');
+['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e=>{e.preventDefault();drop.classList.add('drag');}));
+['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e=>{e.preventDefault();drop.classList.remove('drag');}));
+drop.addEventListener('drop', e => uploadFile(e.dataTransfer.files[0]));
+</script>
+</body>
+</html>

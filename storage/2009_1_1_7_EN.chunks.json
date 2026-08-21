@@ -1,0 +1,2094 @@
+{
+  "engine_version": "0.1.1-dev",
+  "job_id": "fed046c2-7fb7-44a7-bdc0-eae382e0cd14",
+  "judgment_count": 1,
+  "judgments": [
+    {
+      "doc_id": "cf753ba960d55bbb",
+      "source": "sc_reports",
+      "source_file": "2009_1_1_7_EN.pdf",
+      "title": "A vs Improvement Trust Ludhiana & Anr",
+      "appellant": [
+        "A"
+      ],
+      "respondent": [
+        "IMPROVEMENT TRUST LUDHIANA & ANR"
+      ],
+      "other_parties": [],
+      "court": [
+        "SUPREME COURT"
+      ],
+      "judge": [
+        "ALTAMAS KABIR AND MARKANDEY KATJU",
+        "JJ. URBAN DEVELOPMENT:"
+      ],
+      "author_judge": "ALTAMAS KABIR AND MARKANDEY KATJU",
+      "decision_of_court": [],
+      "case_number": "(Civil Appeal No. 9 of 2009)",
+      "neutral_citation": null,
+      "journal_citation": "[2009] 1 S.C.R. 1",
+      "elt_journal_citation": null,
+      "order_date": "2009-01-06",
+      "head_note": "Allotment of plot – Under 'locally displaced person' Scheme – Change to plot in question effected in lieu of original allotment – Allottee transferring the plot with permission of Trust – Transferee denied possession on the ground that original allottee did not fulfil the condition of 'locally displaced person' and subsequent change was effected by an officer not competent to do so –\nHELD: Trust was right in holding that transferee did not acquire any right independent of the transferor – However, since transfer was effected with approval of the Trust before the allotment was cancelled, Trust directed to consider the case of transferee in view of his willingness to pay such additional amount as may be levied for a fresh allotment, provided the plot in question has not been realotted in the meantime.\nThe appellant, with the permission of the respondent-Improvement Trust, acquired on 11.5.1989 a plot from the original allottee, who had earlier been allotted a different plot and later a change to the plot in question was effected in her favour in lieu of the original allotment. However, the appellant was denied possession on the ground that the original allottee was not a 'Locally Displaced Person' which was the eligibility criteria for allotment of plots under the Scheme, and the subsequent change in allotment was effected by an office who was neither authorized nor entitled to do so. The writ petition\nHELD: 1.1. The Chairman of the respondent-Trust rightly passed the order dated 11.2.2004, that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right in the plot and he only acquired whatever rights the transferor or the original allottee had therein. The defect in the allotment made in favour of the original allottee, on account of her ineligibility to avail of the Scheme for rehabilitation of locally displaced persons, was inherited by the appellant as her transferee. [Para 11] [6-F-H]\n1.2. However, since the transfer had been effected in appellant's favour with approval of the Trust before the allotment was cancelled, his case could have been treated differently in the special facts thereof. While the allotment of plot had been made in favour of the original allottee on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment been altered from one plot to another plot, but even the transfer in favour of the appellant had also taken place. [Para 11] [7-A-C]\n1.3. The judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, dated 11th February, 2004, are modified and the Chairman of the Trust is directed to reconsider the case of the appellant in view of his willingness to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving him a reasonable opportunity of being heard, in the event the said plot has not been re-allotted in the meantime. [Para 12] [7-D-F]",
+      "catchwords": [],
+      "acts_referred": [],
+      "keywords": [],
+      "citations": [
+        {
+          "cited_case": null,
+          "citation": "[2009] 1 S.C.R. 1",
+          "treatment": null
+        }
+      ],
+      "counsel": {
+        "appellant": [
+          "R.K. Kapoor and Anis Ahmed Khan"
+        ],
+        "respondent": [
+          "Subramanium Prasad",
+          "Varuna Bhandari Gugnani and Rameshwar Prasad Goyal"
+        ],
+        "others": []
+      },
+      "result": null,
+      "zones": [
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            1,
+            2
+          ]
+        },
+        {
+          "zone": "Z2_PARTIES",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            3,
+            3
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            4,
+            4
+          ]
+        },
+        {
+          "zone": "Z3_CASE_NUMBERS",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            5,
+            5
+          ]
+        },
+        {
+          "zone": "Z4_DATE_LINE",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            6,
+            6
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            7,
+            7
+          ]
+        },
+        {
+          "zone": "Z5_CORAM",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            8,
+            9
+          ]
+        },
+        {
+          "zone": "Z7_HEADNOTE",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            10,
+            11
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            17,
+            19
+          ]
+        },
+        {
+          "zone": "Z7_HEADNOTE",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            20,
+            21
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            22,
+            22
+          ]
+        },
+        {
+          "zone": "Z7_HEADNOTE",
+          "page_span": [
+            2,
+            2
+          ],
+          "block_span": [
+            25,
+            25
+          ]
+        },
+        {
+          "zone": "Z10_PROCEDURAL",
+          "page_span": [
+            2,
+            2
+          ],
+          "block_span": [
+            26,
+            27
+          ]
+        },
+        {
+          "zone": "Z11_APPEARANCES",
+          "page_span": [
+            2,
+            2
+          ],
+          "block_span": [
+            28,
+            29
+          ]
+        },
+        {
+          "zone": "Z12_BODY",
+          "page_span": [
+            2,
+            6
+          ],
+          "block_span": [
+            30,
+            72
+          ]
+        },
+        {
+          "zone": "Z14_BACK_MATTER",
+          "page_span": [
+            6,
+            6
+          ],
+          "block_span": [
+            73,
+            81
+          ]
+        }
+      ],
+      "semantic_units": [
+        {
+          "unit_id": "u001",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "BALJIT SINGH"
+        },
+        {
+          "unit_id": "u002",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "A"
+        },
+        {
+          "unit_id": "u003",
+          "zone": "Z2_PARTIES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "V."
+        },
+        {
+          "unit_id": "u004",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "IMPROVEMENT TRUST LUDHIANA & ANR."
+        },
+        {
+          "unit_id": "u005",
+          "zone": "Z3_CASE_NUMBERS",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "(Civil Appeal No. 9 of 2009)"
+        },
+        {
+          "unit_id": "u006",
+          "zone": "Z4_DATE_LINE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "JANUARY 6, 2009"
+        },
+        {
+          "unit_id": "u007",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "B"
+        },
+        {
+          "unit_id": "u008",
+          "zone": "Z5_CORAM",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "[ALTAMAS KABIR AND MARKANDEY KATJU, JJ.]"
+        },
+        {
+          "unit_id": "u009",
+          "zone": "Z5_CORAM",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "URBAN DEVELOPMENT:"
+        },
+        {
+          "unit_id": "u010",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Allotment of plot – Under 'locally displaced person' Scheme – Change to plot in question effected in lieu of original allotment – Allottee transferring the plot with permission of Trust – Transferee denied possession on the ground that original allottee did not fulfil the condition of 'locally displaced person' and subsequent change was effected by an officer not competent to do so –"
+        },
+        {
+          "unit_id": "u011",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "HELD: Trust was right in holding that transferee did not acquire any right independent of the transferor – However, since transfer was effected with approval of the Trust before the allotment was cancelled, Trust directed to consider the case of transferee in view of his willingness to pay such additional amount as may be levied for a fresh allotment, provided the plot in question has not been realotted in the meantime."
+        },
+        {
+          "unit_id": "u012",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "The appellant, with the permission of the respondent-Improvement Trust, acquired on 11.5.1989 a plot from the original allottee, who had earlier been allotted a different plot and later a change to the plot in question was effected in her favour in lieu of the original allotment. However, the appellant was denied possession on the ground that the original allottee was not a 'Locally Displaced Person' which was the eligibility criteria for allotment of plots under the Scheme, and the subsequent change in allotment was effected by an office who was neither authorized nor entitled to do so. The writ petition"
+        },
+        {
+          "unit_id": "u013",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "A of the appellant was dismissed by the High Court holding that he being a transferee, did not have any right in the plot independent of his transferor."
+        },
+        {
+          "unit_id": "u014",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "In the appeal filed by the transferee the question for consideration before the Court was: \"Can a person who is a transferee of a plot of land allotted to the transferor by the Improvement Trust, claim a right to continue with such allotment even after the same is cancelled, particularly, when such transfer was effected with the approval of the Trust?\""
+        },
+        {
+          "unit_id": "u015",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Disposing of the appeal, the Court"
+        },
+        {
+          "unit_id": "u016",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [
+            "[Para 11]",
+            "[6-F-H]"
+          ],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "HELD: 1.1. The Chairman of the respondent-Trust rightly passed the order dated 11.2.2004, that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right in the plot and he only acquired whatever rights the transferor or the original allottee had therein. The defect in the allotment made in favour of the original allottee, on account of her ineligibility to avail of the Scheme for rehabilitation of locally displaced persons, was inherited by the appellant as her transferee. [Para 11] [6-F-H]"
+        },
+        {
+          "unit_id": "u017",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [
+            "[Para 11]",
+            "[7-A-C]"
+          ],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "1.2. However, since the transfer had been effected in appellant's favour with approval of the Trust before the allotment was cancelled, his case could have been treated differently in the special facts thereof. While the allotment of plot had been made in favour of the original allottee on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment been altered from one plot to another plot, but even the transfer in favour of the appellant had also taken place. [Para 11] [7-A-C]"
+        },
+        {
+          "unit_id": "u018",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "H"
+        },
+        {
+          "unit_id": "u019",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [
+            "[Para 12]",
+            "[7-D-F]"
+          ],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "1.3. The judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, dated 11th February, 2004, are modified and the Chairman of the Trust is directed to reconsider the case of the appellant in view of his willingness to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving him a reasonable opportunity of being heard, in the event the said plot has not been re-allotted in the meantime. [Para 12] [7-D-F]"
+        },
+        {
+          "unit_id": "u020",
+          "zone": "Z10_PROCEDURAL",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "CIVIL APPELLATE JURISDICTION : Civil Appeal No. 9 of 2009."
+        },
+        {
+          "unit_id": "u021",
+          "zone": "Z10_PROCEDURAL",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "From the final Judgment and Order dated 30.1.2006 of the High Court of Punjab and Haryana at Chandigarh in Civil Writ Petition No. 11844 of 2004."
+        },
+        {
+          "unit_id": "u022",
+          "zone": "Z11_APPEARANCES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "R.K. Kapoor and Anis Ahmed Khan for the Appellant."
+        },
+        {
+          "unit_id": "u023",
+          "zone": "Z11_APPEARANCES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "Subramanium Prasad, Varuna Bhandari Gugnani and Rameshwar Prasad Goyal for the Respondents."
+        },
+        {
+          "unit_id": "u024",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "procedural_history",
+          "is_quote": false,
+          "page": 2,
+          "text": "The Judgment of the Court was delivered by\nALTAMAS KABIR, J. 1. Leave granted."
+        },
+        {
+          "unit_id": "u025",
+          "zone": "Z12_BODY",
+          "para_no": "2",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 2,
+          "text": "2. Can a person who is a transferee of a plot of land allotted to the transferor by the Improvement Trust, Ludhiana, claim a right to continue with such allotment even after the same is cancelled, particularly when such transfer was effected with the approval of the Trust, is the question for consideration in the instant appeal."
+        },
+        {
+          "unit_id": "u026",
+          "zone": "Z12_BODY",
+          "para_no": "3",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 2,
+          "text": "3. There is no dispute that on 28th October, 1982, one Smt. Shammi Verma was allotted plot No.94-D in the Development Scheme of 256 Acres at Balmik Nagar, Ludhiana, under Memo No.9913 dated 26th October, 1982 issued by the Improvement Trust, Ludhiana. Although, Smt. Verma deposited\nA\nB\nC\nD\nE\nF\nG\nH\nA the amounts which were required to be paid against such allotment, she was informed by the respondent No.1 by its letter dated 2nd January, 1989, that the Trust was unable to make over possession of the plot to her. Subsequently, Smt. Verma was allotted another plot, being No.91-B and an agreement to sell was also executed in her favour."
+        },
+        {
+          "unit_id": "u027",
+          "zone": "Z12_BODY",
+          "para_no": "4",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 3,
+          "text": "4. On 11th May, 1989, the appellant herein acquired the said plot No.91-B from Smt. Verma and such transfer was also permitted by the Trust. Surprisingly, however, three months later on 14th August, 1989, when the appellant applied for approval of the site plan submitted by him, he came to learn that the allotment of plot No.91-B in favour of Smt. Shammi Verma had been cancelled on the ground that such allotment had been made by one Shri S.S. Mann, who was not competent to make such allotment. The appellant allegedly made various representations to the respondent Trust and also to the Government and on consideration thereof the Trust was directed by the Government to restore the plot in question to the appellant and consequently the allotment in favour of Smt. Verma stood restored. It is the case of the appellant that since the interest of Smt. Verma devolved upon him as her approved transferee, possession of plot No.91-B ought to have been made over to him."
+        },
+        {
+          "unit_id": "u028",
+          "zone": "Z12_BODY",
+          "para_no": "5",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 3,
+          "text": "5. However, since the appellant was unable to obtain any relief from the respondents, he filed Civil Writ Petition No.17103 of 2003 before the High Court seeking directions upon the respondents to allot any alternative plot to the appellant in lieu of plot No.94-D in Balmik Nagar, Ludhiana. While disposing of the writ petition on 31st October, 2003, the High Court directed the respondents to pass an appropriate speaking order on the appellant's representation within four months from the date of the order upon production of a certified copy thereof. Pursuant to the said directions, the Chairman of the Trust heard the appellant on 11th February, 2004, but rejected his claim on the ground that although the plot in question had been allotted to\nA B C D E F G H\nSmt. Shammi Verma as a Local Displaced Person, she was not the owner of any portion of the land acquired by the Trust and was not a Displaced Person, which was the eligibility criteria for coming under the Scheme. Even the subsequent change in the allotment was effected by an officer who was neither authorized nor entitled to do so."
+        },
+        {
+          "unit_id": "u029",
+          "zone": "Z12_BODY",
+          "para_no": "6",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 4,
+          "text": "6. The decision of the Chairman of the Trust was challenged by the appellant in Writ Petition No.11844 of 2004, wherein various reliefs were prayed for and in particular for restoration of plot No.91-B, Rajguru Nagar, Ludhiana. On being served with notice, the respondents herein filed their written statement on 23rd December, 2005, claiming that since the predecessor-in-interest of the appellant was ineligible for allotment of the plot in her name, the appellant could not get a better right than she enjoyed in respect of plot No.91-B subsequently offered to her in lieu of plot No.94-D."
+        },
+        {
+          "unit_id": "u030",
+          "zone": "Z12_BODY",
+          "para_no": "7",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "conclusion",
+          "is_quote": false,
+          "page": 4,
+          "text": "7. The High Court dismissed the writ petition by holding that the appellant did not have any independent right in the plot and as a transferee his fortunes depended on the fortunes of the transferor. The High Court having dismissed the civil writ petition, any claim made by the appellant either over plot No.94-D or plot No.94-B also stood rejected. However, according to the appellant, since a mistake had been committed by the respondents themselves at the initial stage and various transactions had already taken place in respect of the plot in question, the cancellation of the allotment which stood transferred to the appellant with the permission of the Trust and its authorities, was unacceptable. However, as indicated hereinbefore, the said argument did not find favour with the High Court, which dismissed the writ petition, which has given rise to the present appeal."
+        },
+        {
+          "unit_id": "u031",
+          "zone": "Z12_BODY",
+          "para_no": "8",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "submissions_appellant",
+          "is_quote": true,
+          "page": 4,
+          "text": "8. On behalf of the appellant it was urged that the transfer effected in his favour with the approval of the Trust created an interest in the plot in his favour which was independent of and not dependent on the allotment made in favour of Smt. Shammi\nA\nB\nC\nD\nE\nF\nG\nH\nA Verma. It was urged that after the transfer was effected in his name on 11th May, 1989, a fresh right accrued in the appellant's favour and Smt. Verma ceased to have any interest in the plot thereafter and, in any event, she had no subsisting right in the plot on 14th August, 1989, when the allotment was cancelled."
+        },
+        {
+          "unit_id": "u032",
+          "zone": "Z12_BODY",
+          "para_no": "9",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 5,
+          "text": "9. It was also urged that the amounts deposited for allotment of the plot had yet to be refunded and if the respondents were determined to re-allot the plot on fresh terms, the appellant was willing to pay any additional amount that might be imposed to retain the plot or even for a fresh allotment in his name, in the special facts of the case."
+        },
+        {
+          "unit_id": "u033",
+          "zone": "Z12_BODY",
+          "para_no": "10",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "submissions_appellant",
+          "is_quote": false,
+          "page": 5,
+          "text": "10. The submissions made on behalf of the appellant were vehemently opposed on behalf of the respondents and on their behalf it was maintained that since the predecessor-in-interest of the appellant, Smt. Shammi Verma, was not eligible for allotment of any plot under the Scheme, the allotment had been rightly terminated and the appellant could not derive any right thereto on account of the transfer made in his favour. According to the respondents, the appellant would have to sink or swim with the fortunes of his transferor as no independent right had been acquired by him by virtue of such transfer."
+        },
+        {
+          "unit_id": "u034",
+          "zone": "Z12_BODY",
+          "para_no": "11",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "submissions_appellant",
+          "is_quote": true,
+          "page": 5,
+          "text": "11. Having considered the submissions made on behalf of the respective parties and the materials on record, we are unable to accept the case as made out on behalf of the appellant. We agree with the Chairman of the Trust that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right in the plot and he only acquired whatever rights the transferor or the original allottee had therein. The position may have been different if after the transfer a fresh allotment had been made in favour of the appellant. The defect in the allotment made in Smt. Shammi Verma's favour, on account of her ineligibility to avail of the Scheme for rehabilitation of Locally Displaced Persons, was\ninherited by the appellant as her transferee. The view taken by the Chairman of the Trust in his order dated 11th February, 2004 and affirmed by the High Court, cannot be faulted. However, since the transfer was effected in the appellant's favour with the approval of the Trust before the allotment was cancelled, the appellant's case could have been treated differently in the special facts thereof. While the allotment of the plot was made in Smt. Verma's favour on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment been altered from one plot to another plot, but even the transfer in favour of the appellant had taken place."
+        },
+        {
+          "unit_id": "u035",
+          "zone": "Z12_BODY",
+          "para_no": "12",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 6,
+          "text": "12. We, accordingly, dispose of the appeal by modifying the judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, Ludhiana dated 11th February, 2004, and directing the said Chairman to reconsider the case of the appellant in the light of the submissions made on his behalf that he was willing to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving the appellant a reasonable opportunity of being heard, in the event the said plot has not been re-allotted in the meantime. Such consideration must be completed by the Chairman of the Trust within two months from the date of communication of this order and in the event the plot in question has not been re-allotted, the same shall not be re-allotted until a decision is arrived at in terms of the directions given in this order."
+        },
+        {
+          "unit_id": "u036",
+          "zone": "Z12_BODY",
+          "para_no": "13",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 6,
+          "text": "13. In the facts of the case, the parties will bear their own costs."
+        },
+        {
+          "unit_id": "u037",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "R.P."
+        },
+        {
+          "unit_id": "u038",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "Appeal disposed of."
+        },
+        {
+          "unit_id": "u039",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "A"
+        },
+        {
+          "unit_id": "u040",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "B"
+        },
+        {
+          "unit_id": "u041",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "C"
+        },
+        {
+          "unit_id": "u042",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "D"
+        },
+        {
+          "unit_id": "u043",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "E"
+        },
+        {
+          "unit_id": "u044",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "F"
+        },
+        {
+          "unit_id": "u045",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "G"
+        }
+      ],
+      "chunks": [
+        {
+          "uuid": "290f420f-ee53-4f46-b516-d6ab3ab1ce1c",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u001",
+            "u002"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "BALJIT SINGH\n\nA",
+          "char_len": 15
+        },
+        {
+          "uuid": "d580179a-b66a-4878-9fb9-6a95c38cb569",
+          "level": "small",
+          "parent_uuid": "290f420f-ee53-4f46-b516-d6ab3ab1ce1c",
+          "unit_ids": [
+            "u001",
+            "u002"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "BALJIT SINGH\n\nA",
+          "char_len": 15
+        },
+        {
+          "uuid": "1d17a585-43bf-43c9-bff2-9e805fc018f7",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u003"
+          ],
+          "zone": "Z2_PARTIES",
+          "para_range": null,
+          "text": "V.",
+          "char_len": 2
+        },
+        {
+          "uuid": "9820474a-4d9e-4447-bbac-aaefe80cd612",
+          "level": "small",
+          "parent_uuid": "1d17a585-43bf-43c9-bff2-9e805fc018f7",
+          "unit_ids": [
+            "u003"
+          ],
+          "zone": "Z2_PARTIES",
+          "para_range": null,
+          "text": "V.",
+          "char_len": 2
+        },
+        {
+          "uuid": "e978f408-97df-44f2-a765-6a230f9139ee",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u004"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "IMPROVEMENT TRUST LUDHIANA & ANR.",
+          "char_len": 33
+        },
+        {
+          "uuid": "68fdded1-1eb4-4a89-b910-2b5247d87ca5",
+          "level": "small",
+          "parent_uuid": "e978f408-97df-44f2-a765-6a230f9139ee",
+          "unit_ids": [
+            "u004"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "IMPROVEMENT TRUST LUDHIANA & ANR.",
+          "char_len": 33
+        },
+        {
+          "uuid": "fd075dc8-a3e8-4a1e-b510-616a70867489",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u005"
+          ],
+          "zone": "Z3_CASE_NUMBERS",
+          "para_range": null,
+          "text": "(Civil Appeal No. 9 of 2009)",
+          "char_len": 28
+        },
+        {
+          "uuid": "e40f1fb3-2585-420a-b7b1-cb8d0a4e4622",
+          "level": "small",
+          "parent_uuid": "fd075dc8-a3e8-4a1e-b510-616a70867489",
+          "unit_ids": [
+            "u005"
+          ],
+          "zone": "Z3_CASE_NUMBERS",
+          "para_range": null,
+          "text": "(Civil Appeal No. 9 of 2009)",
+          "char_len": 28
+        },
+        {
+          "uuid": "ede1bbb6-beb1-41c2-89af-0818c19d21b3",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u006"
+          ],
+          "zone": "Z4_DATE_LINE",
+          "para_range": null,
+          "text": "JANUARY 6, 2009",
+          "char_len": 15
+        },
+        {
+          "uuid": "a5809bdf-f308-4e4a-98d1-0f181e85c2b1",
+          "level": "small",
+          "parent_uuid": "ede1bbb6-beb1-41c2-89af-0818c19d21b3",
+          "unit_ids": [
+            "u006"
+          ],
+          "zone": "Z4_DATE_LINE",
+          "para_range": null,
+          "text": "JANUARY 6, 2009",
+          "char_len": 15
+        },
+        {
+          "uuid": "02ba53cf-d7b9-4c42-bb1a-80383ea9d113",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u007"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "B",
+          "char_len": 1
+        },
+        {
+          "uuid": "6c8ffcb9-e168-4a3a-a84e-a415a69e3b28",
+          "level": "small",
+          "parent_uuid": "02ba53cf-d7b9-4c42-bb1a-80383ea9d113",
+          "unit_ids": [
+            "u007"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "B",
+          "char_len": 1
+        },
+        {
+          "uuid": "1d8ace08-b048-420f-9c15-22f83fecaa06",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u008",
+            "u009"
+          ],
+          "zone": "Z5_CORAM",
+          "para_range": null,
+          "text": "[ALTAMAS KABIR AND MARKANDEY KATJU, JJ.]\n\nURBAN DEVELOPMENT:",
+          "char_len": 60
+        },
+        {
+          "uuid": "9a482ba1-616e-48be-b45b-05b82fcd66e5",
+          "level": "small",
+          "parent_uuid": "1d8ace08-b048-420f-9c15-22f83fecaa06",
+          "unit_ids": [
+            "u008",
+            "u009"
+          ],
+          "zone": "Z5_CORAM",
+          "para_range": null,
+          "text": "[ALTAMAS KABIR AND MARKANDEY KATJU, JJ.]\n\nURBAN DEVELOPMENT:",
+          "char_len": 60
+        },
+        {
+          "uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u010",
+            "u011",
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Allotment of plot – Under 'locally displaced person' Scheme – Change to plot in question effected in lieu of original allotment – Allottee transferring the plot with permission of Trust – Transferee denied possession on the ground that original allottee did not fulfil the condition of 'locally displaced person' and subsequent change was effected by an officer not competent to do so –\n\nHELD: Trust was right in holding that transferee did not acquire any right independent of the transferor – However, since transfer was effected with approval of the Trust before the allotment was cancelled, Trust directed to consider the case of transferee in view of his willingness to pay such additional amount as may be levied for a fresh allotment, provided the plot in question has not been realotted in the meantime.\n\nThe appellant, with the permission of the respondent-Improvement Trust, acquired on 11.5.1989 a plot from the original allottee, who had earlier been allotted a different plot and later a change to the plot in question was effected in her favour in lieu of the original allotment. However, the appellant was denied possession on the ground that the original allottee was not a 'Locally Displaced Person' which was the eligibility criteria for allotment of plots under the Scheme, and the subsequent change in allotment was effected by an office who was neither authorized nor entitled to do so. The writ petition",
+          "char_len": 1425
+        },
+        {
+          "uuid": "3bbd0304-29cc-4b17-a132-43dcae1d6a72",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u010"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Allotment of plot – Under 'locally displaced person' Scheme – Change to plot in question effected in lieu of original allotment – Allottee transferring the plot with permission of Trust – Transferee denied possession on the ground that original allottee di",
+          "char_len": 256
+        },
+        {
+          "uuid": "ab766d3b-d18a-4ee6-b912-cdb2c1a04e55",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u010",
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "d not fulfil the condition of 'locally displaced person' and subsequent change was effected by an officer not competent to do so –\n\nHELD: ",
+          "char_len": 138
+        },
+        {
+          "uuid": "3343be4e-eee9-4205-b531-c369bf5920fb",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Trust was right in holding that transferee did not acquire any right independent of the transferor – However, since transfer was effected with approval of the Trust before the allotment was cancelled, Trust directed to consider the case of transferee in vi",
+          "char_len": 256
+        },
+        {
+          "uuid": "4dc86ecd-5212-469b-ac23-f1f675195255",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "ew of his willingness to pay such additional amount as may be levied for a fresh allotment, provided the plot in question has not been realotted in the meantime.\n\n",
+          "char_len": 163
+        },
+        {
+          "uuid": "74025cec-1fb9-4f89-a968-896b111412d1",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "The appellant, with the permission of the respondent-Improvement Trust, acquired on 11.5.1989 a plot from the original allottee, who had earlier been allotted a different plot and later a change to the plot in question was effected in her favour in lieu of",
+          "char_len": 256
+        },
+        {
+          "uuid": "79fd2909-a280-438d-abd8-9c72bf6ef7cf",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": " the original allotment. ",
+          "char_len": 25
+        },
+        {
+          "uuid": "2ed3a0cd-6140-4105-99f7-a8d7b526fe8d",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "However, the appellant was denied possession on the ground that the original allottee was not a 'Locally Displaced Person' which was the eligibility criteria for allotment of plots under the Scheme, and the subsequent change in allotment was effected by an",
+          "char_len": 256
+        },
+        {
+          "uuid": "46c48cf3-4ee0-409b-9d27-7402010e7ac8",
+          "level": "small",
+          "parent_uuid": "1f4f7766-ee01-4bc4-a384-9c40156116ae",
+          "unit_ids": [
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": " office who was neither authorized nor entitled to do so. The writ petition",
+          "char_len": 75
+        },
+        {
+          "uuid": "fd366f5c-eef2-4c47-b0b0-5ade13d33750",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u013",
+            "u014",
+            "u015"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "A of the appellant was dismissed by the High Court holding that he being a transferee, did not have any right in the plot independent of his transferor.\n\nIn the appeal filed by the transferee the question for consideration before the Court was: \"Can a person who is a transferee of a plot of land allotted to the transferor by the Improvement Trust, claim a right to continue with such allotment even after the same is cancelled, particularly, when such transfer was effected with the approval of the Trust?\"\n\nDisposing of the appeal, the Court",
+          "char_len": 544
+        },
+        {
+          "uuid": "05a95362-462e-4bf2-bb42-397fa93a25b9",
+          "level": "small",
+          "parent_uuid": "fd366f5c-eef2-4c47-b0b0-5ade13d33750",
+          "unit_ids": [
+            "u013",
+            "u014"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "A of the appellant was dismissed by the High Court holding that he being a transferee, did not have any right in the plot independent of his transferor.\n\nIn the appeal filed by the transferee the question for consideration before the Court was: ",
+          "char_len": 245
+        },
+        {
+          "uuid": "4701e22f-f66e-4a9f-b973-c115ea22c9fd",
+          "level": "small",
+          "parent_uuid": "fd366f5c-eef2-4c47-b0b0-5ade13d33750",
+          "unit_ids": [
+            "u014"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "\"Can a person who is a transferee of a plot of land allotted to the transferor by the Improvement Trust, claim a right to continue with such allotment even after the same is cancelled, particularly, when such transfer was effected with the approval of the ",
+          "char_len": 256
+        },
+        {
+          "uuid": "8cf01987-aea5-4b10-a09c-9a4e2034ced2",
+          "level": "small",
+          "parent_uuid": "fd366f5c-eef2-4c47-b0b0-5ade13d33750",
+          "unit_ids": [
+            "u014",
+            "u015"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Trust?\"\n\nDisposing of the appeal, the Court",
+          "char_len": 43
+        },
+        {
+          "uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u016",
+            "u017"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "HELD: 1.1. The Chairman of the respondent-Trust rightly passed the order dated 11.2.2004, that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right in the plot and he only acquired whatever rights the transferor or the original allottee had therein. The defect in the allotment made in favour of the original allottee, on account of her ineligibility to avail of the Scheme for rehabilitation of locally displaced persons, was inherited by the appellant as her transferee. [Para 11] [6-F-H]\n\n1.2. However, since the transfer had been effected in appellant's favour with approval of the Trust before the allotment was cancelled, his case could have been treated differently in the special facts thereof. While the allotment of plot had been made in favour of the original allottee on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment been altered from one plot to another plot, but even the transfer in favour of the appellant had also taken place. [Para 11] [7-A-C]",
+          "char_len": 1206
+        },
+        {
+          "uuid": "e2e347d5-3c9d-4639-8734-f623e797a332",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u016"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "HELD: 1.1. ",
+          "char_len": 11
+        },
+        {
+          "uuid": "a1c47d9c-d261-4fe8-a980-b6cc2b1c670b",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u016"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "The Chairman of the respondent-Trust rightly passed the order dated 11.2.2004, that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right i",
+          "char_len": 256
+        },
+        {
+          "uuid": "b0b25097-9879-45b2-81bc-389200dc071d",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u016"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "n the plot and he only acquired whatever rights the transferor or the original allottee had therein. ",
+          "char_len": 101
+        },
+        {
+          "uuid": "4a116ef2-acb8-4ddf-bd55-7333b7e9a343",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u016",
+            "u017"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "The defect in the allotment made in favour of the original allottee, on account of her ineligibility to avail of the Scheme for rehabilitation of locally displaced persons, was inherited by the appellant as her transferee. [Para 11] [6-F-H]\n\n1.2. ",
+          "char_len": 247
+        },
+        {
+          "uuid": "768fa211-5777-4508-aa5b-a32aaa562f0c",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u017"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "However, since the transfer had been effected in appellant's favour with approval of the Trust before the allotment was cancelled, his case could have been treated differently in the special facts thereof. ",
+          "char_len": 206
+        },
+        {
+          "uuid": "a28c9bce-2945-4e78-bd76-5b1a4e8c296c",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u017"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "While the allotment of plot had been made in favour of the original allottee on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment bee",
+          "char_len": 256
+        },
+        {
+          "uuid": "adfc61d9-da0a-4741-93ae-da70eb5d009f",
+          "level": "small",
+          "parent_uuid": "b0ca8c4a-cf9c-4f86-ac3b-215eef1091e3",
+          "unit_ids": [
+            "u017"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "n altered from one plot to another plot, but even the transfer in favour of the appellant had also taken place. [Para 11] [7-A-C]",
+          "char_len": 129
+        },
+        {
+          "uuid": "d108c4ae-8be4-4d81-9bfa-223929dde8ae",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u018"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "H",
+          "char_len": 1
+        },
+        {
+          "uuid": "59174f22-5192-4b8e-9445-c65c29cbe5b2",
+          "level": "small",
+          "parent_uuid": "d108c4ae-8be4-4d81-9bfa-223929dde8ae",
+          "unit_ids": [
+            "u018"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "H",
+          "char_len": 1
+        },
+        {
+          "uuid": "e3969b93-c503-417c-bb01-663e72e98741",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "1.3. The judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, dated 11th February, 2004, are modified and the Chairman of the Trust is directed to reconsider the case of the appellant in view of his willingness to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving him a reasonable opportunity of being heard, in the event the said plot has not been re-allotted in the meantime. [Para 12] [7-D-F]",
+          "char_len": 523
+        },
+        {
+          "uuid": "a36c953e-3f2d-47f9-acb8-0d7cb4bfd93b",
+          "level": "small",
+          "parent_uuid": "e3969b93-c503-417c-bb01-663e72e98741",
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "1.3. ",
+          "char_len": 5
+        },
+        {
+          "uuid": "8f9f15f2-fb34-46e5-90c4-0b480f5a1713",
+          "level": "small",
+          "parent_uuid": "e3969b93-c503-417c-bb01-663e72e98741",
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "The judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, dated 11th February, 2004, are modified and the Chairman of the Trust is directed to reconsider the case of the appellant in view of his wi",
+          "char_len": 256
+        },
+        {
+          "uuid": "c0be5e33-c25f-4b93-a8a0-9660c5f14bcd",
+          "level": "small",
+          "parent_uuid": "e3969b93-c503-417c-bb01-663e72e98741",
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "llingness to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving him a reasonable opportunity of being heard, in the event the said plot has not been re-allotted in the meantime. ",
+          "char_len": 245
+        },
+        {
+          "uuid": "96dcc2a1-8904-42b7-808c-d3abef4b6df2",
+          "level": "small",
+          "parent_uuid": "e3969b93-c503-417c-bb01-663e72e98741",
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "[Para 12] [7-D-F]",
+          "char_len": 17
+        },
+        {
+          "uuid": "f0e552b4-793b-4a4e-bfc4-2b77ceaa13e1",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u020",
+            "u021"
+          ],
+          "zone": "Z10_PROCEDURAL",
+          "para_range": null,
+          "text": "CIVIL APPELLATE JURISDICTION : Civil Appeal No. 9 of 2009.\n\nFrom the final Judgment and Order dated 30.1.2006 of the High Court of Punjab and Haryana at Chandigarh in Civil Writ Petition No. 11844 of 2004.",
+          "char_len": 205
+        },
+        {
+          "uuid": "e5b1bbde-0455-4780-af60-433b7e761b59",
+          "level": "small",
+          "parent_uuid": "f0e552b4-793b-4a4e-bfc4-2b77ceaa13e1",
+          "unit_ids": [
+            "u020",
+            "u021"
+          ],
+          "zone": "Z10_PROCEDURAL",
+          "para_range": null,
+          "text": "CIVIL APPELLATE JURISDICTION : Civil Appeal No. 9 of 2009.\n\nFrom the final Judgment and Order dated 30.1.2006 of the High Court of Punjab and Haryana at Chandigarh in Civil Writ Petition No. 11844 of 2004.",
+          "char_len": 205
+        },
+        {
+          "uuid": "9d72c4e4-2893-4873-bf65-bf48f3c1a586",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u022",
+            "u023"
+          ],
+          "zone": "Z11_APPEARANCES",
+          "para_range": null,
+          "text": "R.K. Kapoor and Anis Ahmed Khan for the Appellant.\n\nSubramanium Prasad, Varuna Bhandari Gugnani and Rameshwar Prasad Goyal for the Respondents.",
+          "char_len": 143
+        },
+        {
+          "uuid": "3a6ba226-1c8c-4ebe-a7ce-d10701428095",
+          "level": "small",
+          "parent_uuid": "9d72c4e4-2893-4873-bf65-bf48f3c1a586",
+          "unit_ids": [
+            "u022",
+            "u023"
+          ],
+          "zone": "Z11_APPEARANCES",
+          "para_range": null,
+          "text": "R.K. Kapoor and Anis Ahmed Khan for the Appellant.\n\nSubramanium Prasad, Varuna Bhandari Gugnani and Rameshwar Prasad Goyal for the Respondents.",
+          "char_len": 143
+        },
+        {
+          "uuid": "c25bceb0-c0db-4821-9dea-8df010451545",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u024"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "The Judgment of the Court was delivered by\nALTAMAS KABIR, J. 1. Leave granted.",
+          "char_len": 78
+        },
+        {
+          "uuid": "6237314d-e961-435b-ad6f-e7c8e8ad5768",
+          "level": "small",
+          "parent_uuid": "c25bceb0-c0db-4821-9dea-8df010451545",
+          "unit_ids": [
+            "u024"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "The Judgment of the Court was delivered by\nALTAMAS KABIR, J. 1. Leave granted.",
+          "char_len": 78
+        },
+        {
+          "uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u025",
+            "u026",
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "2. Can a person who is a transferee of a plot of land allotted to the transferor by the Improvement Trust, Ludhiana, claim a right to continue with such allotment even after the same is cancelled, particularly when such transfer was effected with the approval of the Trust, is the question for consideration in the instant appeal.\n\n3. There is no dispute that on 28th October, 1982, one Smt. Shammi Verma was allotted plot No.94-D in the Development Scheme of 256 Acres at Balmik Nagar, Ludhiana, under Memo No.9913 dated 26th October, 1982 issued by the Improvement Trust, Ludhiana. Although, Smt. Verma deposited\nA\nB\nC\nD\nE\nF\nG\nH\nA the amounts which were required to be paid against such allotment, she was informed by the respondent No.1 by its letter dated 2nd January, 1989, that the Trust was unable to make over possession of the plot to her. Subsequently, Smt. Verma was allotted another plot, being No.91-B and an agreement to sell was also executed in her favour.\n\n4. On 11th May, 1989, the appellant herein acquired the said plot No.91-B from Smt. Verma and such transfer was also permitted by the Trust. Surprisingly, however, three months later on 14th August, 1989, when the appellant applied for approval of the site plan submitted by him, he came to learn that the allotment of plot No.91-B in favour of Smt. Shammi Verma had been cancelled on the ground that such allotment had been made by one Shri S.S. Mann, who was not competent to make such allotment. The appellant allegedly made various representations to the respondent Trust and also to the Government and on consideration thereof the Trust was directed by the Government to restore the plot in question to the appellant and consequently the allotment in favour of Smt. Verma stood restored. It is the case of the appellant that since the interest of Smt. Verma devolved upon him as her approved transferee, possession of plot No.91-B ought to have been made over to him.",
+          "char_len": 1946
+        },
+        {
+          "uuid": "b54aa6c7-0640-4fc3-8422-c76b52a1ed8c",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u025"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "2. ",
+          "char_len": 3
+        },
+        {
+          "uuid": "4c01b4a1-b9a8-4583-9d3f-4d0f5476dc20",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u025"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Can a person who is a transferee of a plot of land allotted to the transferor by the Improvement Trust, Ludhiana, claim a right to continue with such allotment even after the same is cancelled, particularly when such transfer was effected with the approval",
+          "char_len": 256
+        },
+        {
+          "uuid": "568da513-33e2-4b0a-bd76-8d46706da76a",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u025",
+            "u026"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": " of the Trust, is the question for consideration in the instant appeal.\n\n3. There is no dispute that on 28th October, 1982, one Smt. ",
+          "char_len": 133
+        },
+        {
+          "uuid": "538cd1f7-b8f5-4bc0-bd6f-a9f27f42f7af",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u026"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Shammi Verma was allotted plot No.94-D in the Development Scheme of 256 Acres at Balmik Nagar, Ludhiana, under Memo No.9913 dated 26th October, 1982 issued by the Improvement Trust, Ludhiana. Although, Smt. ",
+          "char_len": 207
+        },
+        {
+          "uuid": "d3a6b485-4de6-4721-ba64-6f94b8840247",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u026"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Verma deposited\nA\nB\nC\nD\nE\nF\nG\nH\nA the amounts which were required to be paid against such allotment, she was informed by the respondent No.1 by its letter dated 2nd January, 1989, that the Trust was unable to make over possession of the plot to her. ",
+          "char_len": 250
+        },
+        {
+          "uuid": "f8f00244-cfee-452b-aae1-a6fa9603bb95",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u026",
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Subsequently, Smt. Verma was allotted another plot, being No.91-B and an agreement to sell was also executed in her favour.\n\n4. On 11th May, 1989, the appellant herein acquired the said plot No.91-B from Smt. ",
+          "char_len": 209
+        },
+        {
+          "uuid": "09d97fbb-e7fd-4900-8f40-dd870632422c",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Verma and such transfer was also permitted by the Trust. ",
+          "char_len": 57
+        },
+        {
+          "uuid": "29a37a66-da18-4797-8188-de4be69ea656",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Surprisingly, however, three months later on 14th August, 1989, when the appellant applied for approval of the site plan submitted by him, he came to learn that the allotment of plot No.91-B in favour of Smt. ",
+          "char_len": 209
+        },
+        {
+          "uuid": "44420e2f-1c55-47c6-b961-8ebe616483a4",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "Shammi Verma had been cancelled on the ground that such allotment had been made by one Shri S.S. Mann, who was not competent to make such allotment. ",
+          "char_len": 149
+        },
+        {
+          "uuid": "f5f58620-4bb3-4b2b-964c-cbf814ce19ff",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": "The appellant allegedly made various representations to the respondent Trust and also to the Government and on consideration thereof the Trust was directed by the Government to restore the plot in question to the appellant and consequently the allotment in",
+          "char_len": 256
+        },
+        {
+          "uuid": "9bfedb7c-b3bb-47d9-ae30-607a620c23d3",
+          "level": "small",
+          "parent_uuid": "7ee20467-d8c0-4252-925f-058ebc49d3c1",
+          "unit_ids": [
+            "u027"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2 to 4",
+          "text": " favour of Smt. Verma stood restored. It is the case of the appellant that since the interest of Smt. Verma devolved upon him as her approved transferee, possession of plot No.91-B ought to have been made over to him.",
+          "char_len": 217
+        },
+        {
+          "uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u028",
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "5. However, since the appellant was unable to obtain any relief from the respondents, he filed Civil Writ Petition No.17103 of 2003 before the High Court seeking directions upon the respondents to allot any alternative plot to the appellant in lieu of plot No.94-D in Balmik Nagar, Ludhiana. While disposing of the writ petition on 31st October, 2003, the High Court directed the respondents to pass an appropriate speaking order on the appellant's representation within four months from the date of the order upon production of a certified copy thereof. Pursuant to the said directions, the Chairman of the Trust heard the appellant on 11th February, 2004, but rejected his claim on the ground that although the plot in question had been allotted to\nA B C D E F G H\nSmt. Shammi Verma as a Local Displaced Person, she was not the owner of any portion of the land acquired by the Trust and was not a Displaced Person, which was the eligibility criteria for coming under the Scheme. Even the subsequent change in the allotment was effected by an officer who was neither authorized nor entitled to do so.\n\n6. The decision of the Chairman of the Trust was challenged by the appellant in Writ Petition No.11844 of 2004, wherein various reliefs were prayed for and in particular for restoration of plot No.91-B, Rajguru Nagar, Ludhiana. On being served with notice, the respondents herein filed their written statement on 23rd December, 2005, claiming that since the predecessor-in-interest of the appellant was ineligible for allotment of the plot in her name, the appellant could not get a better right than she enjoyed in respect of plot No.91-B subsequently offered to her in lieu of plot No.94-D.",
+          "char_len": 1695
+        },
+        {
+          "uuid": "a33222d3-c635-45a9-a98c-572c955e3ca3",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "5. ",
+          "char_len": 3
+        },
+        {
+          "uuid": "081595f3-a4e6-4d76-b8f6-51b1ad6ace08",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "However, since the appellant was unable to obtain any relief from the respondents, he filed Civil Writ Petition No.17103 of 2003 before the High Court seeking directions upon the respondents to allot any alternative plot to the appellant in lieu of plot No",
+          "char_len": 256
+        },
+        {
+          "uuid": "6b3dc4df-a71f-4ff7-b301-b52ff54dbfaf",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": ".94-D in Balmik Nagar, Ludhiana. ",
+          "char_len": 33
+        },
+        {
+          "uuid": "16d3a740-64b3-4f13-a3c9-39a012aa70cf",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "While disposing of the writ petition on 31st October, 2003, the High Court directed the respondents to pass an appropriate speaking order on the appellant's representation within four months from the date of the order upon production of a certified copy th",
+          "char_len": 256
+        },
+        {
+          "uuid": "c079cbfe-45d5-43c7-b764-1e0d731e6768",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "ereof. Pursuant to the said directions, the Chairman of the Trust heard the appellant on 11th February, 2004, but rejected his claim on the ground that although the plot in question had been allotted to\nA B C D E F G H\nSmt. ",
+          "char_len": 224
+        },
+        {
+          "uuid": "bfcd20c5-739d-4186-9690-59e75ae4c743",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "Shammi Verma as a Local Displaced Person, she was not the owner of any portion of the land acquired by the Trust and was not a Displaced Person, which was the eligibility criteria for coming under the Scheme. ",
+          "char_len": 209
+        },
+        {
+          "uuid": "a29f0254-6ae7-4d53-b620-3ba7d51b3cf7",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u028",
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "Even the subsequent change in the allotment was effected by an officer who was neither authorized nor entitled to do so.\n\n6. ",
+          "char_len": 125
+        },
+        {
+          "uuid": "9b93be10-d5f2-40b9-9f66-ef509d208511",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "The decision of the Chairman of the Trust was challenged by the appellant in Writ Petition No.11844 of 2004, wherein various reliefs were prayed for and in particular for restoration of plot No.91-B, Rajguru Nagar, Ludhiana. ",
+          "char_len": 225
+        },
+        {
+          "uuid": "8d606057-e314-4434-93bb-d621d5721b8f",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "On being served with notice, the respondents herein filed their written statement on 23rd December, 2005, claiming that since the predecessor-in-interest of the appellant was ineligible for allotment of the plot in her name, the appellant could not get a b",
+          "char_len": 256
+        },
+        {
+          "uuid": "03ab1508-0b9c-4a78-b584-a069b81c1beb",
+          "level": "small",
+          "parent_uuid": "2560efac-494f-42b9-942c-9e40c89fb82a",
+          "unit_ids": [
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5 to 6",
+          "text": "etter right than she enjoyed in respect of plot No.91-B subsequently offered to her in lieu of plot No.94-D.",
+          "char_len": 108
+        },
+        {
+          "uuid": "90aa6ad7-b5ab-48b7-81fa-c6e5b0742be9",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7",
+          "text": "7. The High Court dismissed the writ petition by holding that the appellant did not have any independent right in the plot and as a transferee his fortunes depended on the fortunes of the transferor. The High Court having dismissed the civil writ petition, any claim made by the appellant either over plot No.94-D or plot No.94-B also stood rejected. However, according to the appellant, since a mistake had been committed by the respondents themselves at the initial stage and various transactions had already taken place in respect of the plot in question, the cancellation of the allotment which stood transferred to the appellant with the permission of the Trust and its authorities, was unacceptable. However, as indicated hereinbefore, the said argument did not find favour with the High Court, which dismissed the writ petition, which has given rise to the present appeal.",
+          "char_len": 879
+        },
+        {
+          "uuid": "c934132b-0d69-418d-bfc2-92a45c04ac98",
+          "level": "small",
+          "parent_uuid": "90aa6ad7-b5ab-48b7-81fa-c6e5b0742be9",
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7",
+          "text": "7. The High Court dismissed the writ petition by holding that the appellant did not have any independent right in the plot and as a transferee his fortunes depended on the fortunes of the transferor. ",
+          "char_len": 200
+        },
+        {
+          "uuid": "cd67d29c-9cb9-475c-a9f4-5124fe285e09",
+          "level": "small",
+          "parent_uuid": "90aa6ad7-b5ab-48b7-81fa-c6e5b0742be9",
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7",
+          "text": "The High Court having dismissed the civil writ petition, any claim made by the appellant either over plot No.94-D or plot No.94-B also stood rejected. ",
+          "char_len": 151
+        },
+        {
+          "uuid": "62150ce5-cb3c-47af-ade3-794c9be25a0b",
+          "level": "small",
+          "parent_uuid": "90aa6ad7-b5ab-48b7-81fa-c6e5b0742be9",
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7",
+          "text": "However, according to the appellant, since a mistake had been committed by the respondents themselves at the initial stage and various transactions had already taken place in respect of the plot in question, the cancellation of the allotment which stood tr",
+          "char_len": 256
+        },
+        {
+          "uuid": "6474675c-d71b-40a4-a1f6-6c73b9fcc195",
+          "level": "small",
+          "parent_uuid": "90aa6ad7-b5ab-48b7-81fa-c6e5b0742be9",
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7",
+          "text": "ansferred to the appellant with the permission of the Trust and its authorities, was unacceptable. ",
+          "char_len": 99
+        },
+        {
+          "uuid": "e44edd0e-8c50-4bed-a842-f6a1ef4d9814",
+          "level": "small",
+          "parent_uuid": "90aa6ad7-b5ab-48b7-81fa-c6e5b0742be9",
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7",
+          "text": "However, as indicated hereinbefore, the said argument did not find favour with the High Court, which dismissed the writ petition, which has given rise to the present appeal.",
+          "char_len": 173
+        },
+        {
+          "uuid": "72f0f7ab-0e35-40fc-aca3-ebe09354d28c",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "8",
+          "text": "8. On behalf of the appellant it was urged that the transfer effected in his favour with the approval of the Trust created an interest in the plot in his favour which was independent of and not dependent on the allotment made in favour of Smt. Shammi\nA\nB\nC\nD\nE\nF\nG\nH\nA Verma. It was urged that after the transfer was effected in his name on 11th May, 1989, a fresh right accrued in the appellant's favour and Smt. Verma ceased to have any interest in the plot thereafter and, in any event, she had no subsisting right in the plot on 14th August, 1989, when the allotment was cancelled.",
+          "char_len": 585
+        },
+        {
+          "uuid": "f9d99705-28b3-462a-a83d-0344da869025",
+          "level": "small",
+          "parent_uuid": "72f0f7ab-0e35-40fc-aca3-ebe09354d28c",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "8",
+          "text": "8. On behalf of the appellant it was urged that the transfer effected in his favour with the approval of the Trust created an interest in the plot in his favour which was independent of and not dependent on the allotment made in favour of Smt. ",
+          "char_len": 244
+        },
+        {
+          "uuid": "36f26d3d-044e-4491-a48d-af25ab421731",
+          "level": "small",
+          "parent_uuid": "72f0f7ab-0e35-40fc-aca3-ebe09354d28c",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "8",
+          "text": "Shammi\nA\nB\nC\nD\nE\nF\nG\nH\nA Verma. It was urged that after the transfer was effected in his name on 11th May, 1989, a fresh right accrued in the appellant's favour and Smt. ",
+          "char_len": 170
+        },
+        {
+          "uuid": "01da12db-60e4-4c15-90e4-c3423cdf4767",
+          "level": "small",
+          "parent_uuid": "72f0f7ab-0e35-40fc-aca3-ebe09354d28c",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "8",
+          "text": "Verma ceased to have any interest in the plot thereafter and, in any event, she had no subsisting right in the plot on 14th August, 1989, when the allotment was cancelled.",
+          "char_len": 171
+        },
+        {
+          "uuid": "28b35f20-e21c-40cd-8b74-4aa2bc0f4cd8",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u032"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "9",
+          "text": "9. It was also urged that the amounts deposited for allotment of the plot had yet to be refunded and if the respondents were determined to re-allot the plot on fresh terms, the appellant was willing to pay any additional amount that might be imposed to retain the plot or even for a fresh allotment in his name, in the special facts of the case.",
+          "char_len": 345
+        },
+        {
+          "uuid": "9b188d91-5305-4013-bb83-a18b28a53f0d",
+          "level": "small",
+          "parent_uuid": "28b35f20-e21c-40cd-8b74-4aa2bc0f4cd8",
+          "unit_ids": [
+            "u032"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "9",
+          "text": "9. ",
+          "char_len": 3
+        },
+        {
+          "uuid": "73193a67-65e8-4772-b555-0c183d87e3b2",
+          "level": "small",
+          "parent_uuid": "28b35f20-e21c-40cd-8b74-4aa2bc0f4cd8",
+          "unit_ids": [
+            "u032"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "9",
+          "text": "It was also urged that the amounts deposited for allotment of the plot had yet to be refunded and if the respondents were determined to re-allot the plot on fresh terms, the appellant was willing to pay any additional amount that might be imposed to retain",
+          "char_len": 256
+        },
+        {
+          "uuid": "28685e3d-f2f1-48e3-9f63-04a0ea7fa882",
+          "level": "small",
+          "parent_uuid": "28b35f20-e21c-40cd-8b74-4aa2bc0f4cd8",
+          "unit_ids": [
+            "u032"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "9",
+          "text": " the plot or even for a fresh allotment in his name, in the special facts of the case.",
+          "char_len": 86
+        },
+        {
+          "uuid": "773230d2-3cfd-478a-a5c8-d34e0ea79ea3",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "10. The submissions made on behalf of the appellant were vehemently opposed on behalf of the respondents and on their behalf it was maintained that since the predecessor-in-interest of the appellant, Smt. Shammi Verma, was not eligible for allotment of any plot under the Scheme, the allotment had been rightly terminated and the appellant could not derive any right thereto on account of the transfer made in his favour. According to the respondents, the appellant would have to sink or swim with the fortunes of his transferor as no independent right had been acquired by him by virtue of such transfer.",
+          "char_len": 605
+        },
+        {
+          "uuid": "38f2aa62-d5f3-4111-aaea-137be1e510d7",
+          "level": "small",
+          "parent_uuid": "773230d2-3cfd-478a-a5c8-d34e0ea79ea3",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "10. The submissions made on behalf of the appellant were vehemently opposed on behalf of the respondents and on their behalf it was maintained that since the predecessor-in-interest of the appellant, Smt. ",
+          "char_len": 205
+        },
+        {
+          "uuid": "5cf0955b-44e8-4a52-a75a-f405a6b261fb",
+          "level": "small",
+          "parent_uuid": "773230d2-3cfd-478a-a5c8-d34e0ea79ea3",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "Shammi Verma, was not eligible for allotment of any plot under the Scheme, the allotment had been rightly terminated and the appellant could not derive any right thereto on account of the transfer made in his favour. ",
+          "char_len": 217
+        },
+        {
+          "uuid": "719964c2-5a03-4753-8477-35bb3fbab850",
+          "level": "small",
+          "parent_uuid": "773230d2-3cfd-478a-a5c8-d34e0ea79ea3",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "According to the respondents, the appellant would have to sink or swim with the fortunes of his transferor as no independent right had been acquired by him by virtue of such transfer.",
+          "char_len": 183
+        },
+        {
+          "uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "11. Having considered the submissions made on behalf of the respective parties and the materials on record, we are unable to accept the case as made out on behalf of the appellant. We agree with the Chairman of the Trust that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right in the plot and he only acquired whatever rights the transferor or the original allottee had therein. The position may have been different if after the transfer a fresh allotment had been made in favour of the appellant. The defect in the allotment made in Smt. Shammi Verma's favour, on account of her ineligibility to avail of the Scheme for rehabilitation of Locally Displaced Persons, was\ninherited by the appellant as her transferee. The view taken by the Chairman of the Trust in his order dated 11th February, 2004 and affirmed by the High Court, cannot be faulted. However, since the transfer was effected in the appellant's favour with the approval of the Trust before the allotment was cancelled, the appellant's case could have been treated differently in the special facts thereof. While the allotment of the plot was made in Smt. Verma's favour on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment been altered from one plot to another plot, but even the transfer in favour of the appellant had taken place.",
+          "char_len": 1540
+        },
+        {
+          "uuid": "703ed3ba-5b0c-4acf-9296-142c0907a6d5",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "11. Having considered the submissions made on behalf of the respective parties and the materials on record, we are unable to accept the case as made out on behalf of the appellant. ",
+          "char_len": 181
+        },
+        {
+          "uuid": "6d7d368a-475a-4eb5-ac57-396b2620ec71",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "We agree with the Chairman of the Trust that notwithstanding the fact that the transfer of the plot in favour of the appellant had been duly approved by the Trust, the appellant did not acquire any independent right in the plot and he only acquired whateve",
+          "char_len": 256
+        },
+        {
+          "uuid": "65f3819e-ca08-43e6-bf6f-d1469e12a1b6",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "r rights the transferor or the original allottee had therein. The position may have been different if after the transfer a fresh allotment had been made in favour of the appellant. The defect in the allotment made in Smt. ",
+          "char_len": 222
+        },
+        {
+          "uuid": "1d452acb-6482-47af-a660-70d74fb0ad4b",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "Shammi Verma's favour, on account of her ineligibility to avail of the Scheme for rehabilitation of Locally Displaced Persons, was\ninherited by the appellant as her transferee. ",
+          "char_len": 177
+        },
+        {
+          "uuid": "fa065483-62c1-420b-8326-4b56acbec268",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "The view taken by the Chairman of the Trust in his order dated 11th February, 2004 and affirmed by the High Court, cannot be faulted. ",
+          "char_len": 134
+        },
+        {
+          "uuid": "e2628786-f5fb-4dad-8a97-47acd4d97380",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "However, since the transfer was effected in the appellant's favour with the approval of the Trust before the allotment was cancelled, the appellant's case could have been treated differently in the special facts thereof. ",
+          "char_len": 221
+        },
+        {
+          "uuid": "df7960ce-5229-4a4f-b3bb-34feda71d0d8",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "While the allotment of the plot was made in Smt. ",
+          "char_len": 49
+        },
+        {
+          "uuid": "b9697996-519f-4cb5-94be-38edec63efef",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "Verma's favour on 28th October, 1982, it was after almost seven years that the order of cancellation of such allotment was passed by the Trust, during which period not only had the allotment been altered from one plot to another plot, but even the transfer",
+          "char_len": 256
+        },
+        {
+          "uuid": "4488b444-ad50-4a7b-bd54-725eb5e8438a",
+          "level": "small",
+          "parent_uuid": "e6412934-67ab-46e3-a0b0-67f19e3a8ef4",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": " in favour of the appellant had taken place.",
+          "char_len": 44
+        },
+        {
+          "uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u035",
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "12. We, accordingly, dispose of the appeal by modifying the judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, Ludhiana dated 11th February, 2004, and directing the said Chairman to reconsider the case of the appellant in the light of the submissions made on his behalf that he was willing to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving the appellant a reasonable opportunity of being heard, in the event the said plot has not been re-allotted in the meantime. Such consideration must be completed by the Chairman of the Trust within two months from the date of communication of this order and in the event the plot in question has not been re-allotted, the same shall not be re-allotted until a decision is arrived at in terms of the directions given in this order.\n\n13. In the facts of the case, the parties will bear their own costs.",
+          "char_len": 972
+        },
+        {
+          "uuid": "b73e4e54-227f-415f-bc65-7980df056ac7",
+          "level": "small",
+          "parent_uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "12. ",
+          "char_len": 4
+        },
+        {
+          "uuid": "08c721f5-1e01-43a6-9be3-c4b1a28f5d8f",
+          "level": "small",
+          "parent_uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "We, accordingly, dispose of the appeal by modifying the judgment and order of the High Court dated 30th January, 2006, and the order of the Chairman, Improvement Trust, Ludhiana dated 11th February, 2004, and directing the said Chairman to reconsider the c",
+          "char_len": 256
+        },
+        {
+          "uuid": "eb582a59-2be0-4a4d-8c3b-5c8870fd9370",
+          "level": "small",
+          "parent_uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "ase of the appellant in the light of the submissions made on his behalf that he was willing to pay such additional amount as may be levied for a fresh allotment of the plot in question in his favour, after giving the appellant a reasonable opportunity of b",
+          "char_len": 256
+        },
+        {
+          "uuid": "b9782b5c-6140-419a-9e69-abb6fba10e22",
+          "level": "small",
+          "parent_uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "eing heard, in the event the said plot has not been re-allotted in the meantime. ",
+          "char_len": 81
+        },
+        {
+          "uuid": "ef6768c2-a0f5-4a0a-8c60-85ad08c67360",
+          "level": "small",
+          "parent_uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "Such consideration must be completed by the Chairman of the Trust within two months from the date of communication of this order and in the event the plot in question has not been re-allotted, the same shall not be re-allotted until a decision is arrived a",
+          "char_len": 256
+        },
+        {
+          "uuid": "c12dcd1d-1253-4a6d-8b46-8baaaab45a49",
+          "level": "small",
+          "parent_uuid": "0754cb61-62ce-4fa9-8385-df4830e21101",
+          "unit_ids": [
+            "u035",
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "t in terms of the directions given in this order.\n\n13. In the facts of the case, the parties will bear their own costs.",
+          "char_len": 119
+        },
+        {
+          "uuid": "9e7ae62e-2792-438f-801d-5011167fd90f",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u037",
+            "u038",
+            "u039",
+            "u040",
+            "u041",
+            "u042",
+            "u043",
+            "u044",
+            "u045"
+          ],
+          "zone": "Z14_BACK_MATTER",
+          "para_range": null,
+          "text": "R.P.\n\nAppeal disposed of.\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG",
+          "char_len": 46
+        },
+        {
+          "uuid": "ec951d74-2da9-4942-8d60-945b7da11fdb",
+          "level": "small",
+          "parent_uuid": "9e7ae62e-2792-438f-801d-5011167fd90f",
+          "unit_ids": [
+            "u037",
+            "u038",
+            "u039",
+            "u040",
+            "u041",
+            "u042",
+            "u043",
+            "u044",
+            "u045"
+          ],
+          "zone": "Z14_BACK_MATTER",
+          "para_range": null,
+          "text": "R.P.\n\nAppeal disposed of.\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG",
+          "char_len": 46
+        }
+      ],
+      "verification": {
+        "coverage_pct": 100.0,
+        "invariant_failures": [
+          "V8",
+          "V9",
+          "V10"
+        ],
+        "confidence": 0.54,
+        "review_required": true
+      },
+      "engine_version": "0.1.1-dev",
+      "lexicon_version": "0.1.1-dev"
+    }
+  ],
+  "lexicon_version": "0.1.1-dev",
+  "org_id": "lks",
+  "status": "SucceededWithReview"
+}

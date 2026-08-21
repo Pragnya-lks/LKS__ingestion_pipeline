@@ -1,0 +1,3344 @@
+{
+  "engine_version": "0.1.1-dev",
+  "job_id": "aac00603-8ded-4313-a875-fcb0a6e07d9f",
+  "judgment_count": 1,
+  "judgments": [
+    {
+      "doc_id": "63b10b956ef9744c",
+      "source": "sc_reports",
+      "source_file": "2025_1_1_11_EN (1).pdf",
+      "title": "Kim Wansoo vs State of Uttar Pradesh & Ors",
+      "appellant": [
+        "Kim Wansoo"
+      ],
+      "respondent": [
+        "State of Uttar Pradesh & Ors"
+      ],
+      "other_parties": [],
+      "court": [
+        "Supreme Court"
+      ],
+      "judge": [
+        "C.T. Ravikumar",
+        "Sanjay Kumar",
+        "J.J."
+      ],
+      "author_judge": "C.T. Ravikumar",
+      "decision_of_court": [
+        "14. In such circumstances, this appeal is liable to be allowed and resultantly it is allowed and the judgment dated 26.08.2020 in Criminal Misc. Writ Petition No.8063 of 2020 is set aside. As a necessary sequel, the subject FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut and all further proceedings pursuant thereto, qua the appellant stand quashed and set aside.",
+        "15. Pending application(s), if any, shall stand dispose of.",
+        "Result of the case: Appeal allowed."
+      ],
+      "case_number": "(Criminal Appeal No. 15 of 2025)",
+      "neutral_citation": "1990 INSC 363",
+      "journal_citation": "[2023] 11 SCR 313",
+      "elt_journal_citation": null,
+      "order_date": "2025-01-02",
+      "head_note": "Issue for Consideration\nHeadnotes†\nHeld: Normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court u/s. 482 – But that does not mean that it could not be done only in invocation of the extraordinary power u/Art. 226 – Extraordinary power u/Art. 226 or the inherent power u/s. 482 could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice – On facts, the High Court erred in refusing to exercise the extraordinary power u/Art. 226 to quash the FIR and all further proceedings in pursuance thereof, qua the appellant – Perusal of the FIR would reveal that the same did not disclose commission of offence as alleged without anything being added to the recitals thereof – Besides the vague allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant – In such circumstances, asking the appellant to stand the trial would be nothing but an abuse of process of law and as such,\n* Author",
+      "catchwords": [],
+      "acts_referred": [],
+      "keywords": [],
+      "citations": [
+        {
+          "cited_case": null,
+          "citation": "[2025] 1 S.C.R. 1",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "2025 INSC 8",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "[2023] 11 SCR 313",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "AIR 1992 SC 604",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "AIR 1998 SC 128",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "AIR 1985 SC 1668",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "1990 INSC 363",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "1997 INSC 714",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "2004 INSC 404",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "2023 INSC 683",
+          "treatment": null
+        },
+        {
+          "cited_case": null,
+          "citation": "(2004) 6 SCC 522",
+          "treatment": null
+        }
+      ],
+      "counsel": {
+        "appellant": [
+          "M. Shoeb Alam",
+          "Sr. Adv.",
+          "Talha Abdul Rahman",
+          "M. Shaz Khan",
+          "Adnan Yousuf",
+          "Advs."
+        ],
+        "respondent": [
+          "Pallav Shishodia",
+          "Sr. Adv.",
+          "Divyesh Pratap Singh",
+          "Rajat Singh",
+          "Andleeb Naqvi",
+          "Sarthak Chandra",
+          "Arun Pratap Singh Rajawat",
+          "Danish Zubair Khan",
+          "Dr. Lokendra Malik",
+          "Advs."
+        ],
+        "others": []
+      },
+      "result": "Allowed",
+      "zones": [
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "zone": "Z2_PARTIES",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            2,
+            2
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            3,
+            3
+          ]
+        },
+        {
+          "zone": "Z3_CASE_NUMBERS",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            4,
+            4
+          ]
+        },
+        {
+          "zone": "Z4_DATE_LINE",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            5,
+            5
+          ]
+        },
+        {
+          "zone": "Z5_CORAM",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            6,
+            6
+          ]
+        },
+        {
+          "zone": "Z7_HEADNOTE",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            7,
+            7
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            8,
+            8
+          ]
+        },
+        {
+          "zone": "Z7_HEADNOTE",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            9,
+            9
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            10,
+            10
+          ]
+        },
+        {
+          "zone": "Z7_HEADNOTE",
+          "page_span": [
+            0,
+            0
+          ],
+          "block_span": [
+            11,
+            12
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            15,
+            16
+          ]
+        },
+        {
+          "zone": "Z8_CASES_CITED",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            17,
+            17
+          ]
+        },
+        {
+          "zone": "Z1_CITATION_BLOCK",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            18,
+            18
+          ]
+        },
+        {
+          "zone": "Z9_ACTS_KEYWORDS",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            19,
+            19
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            20,
+            20
+          ]
+        },
+        {
+          "zone": "Z9_ACTS_KEYWORDS",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            21,
+            21
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            22,
+            22
+          ]
+        },
+        {
+          "zone": "Z10_PROCEDURAL",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            23,
+            25
+          ]
+        },
+        {
+          "zone": "Z11_APPEARANCES",
+          "page_span": [
+            1,
+            1
+          ],
+          "block_span": [
+            26,
+            28
+          ]
+        },
+        {
+          "zone": "Z15_UNCLASSIFIED",
+          "page_span": [
+            2,
+            2
+          ],
+          "block_span": [
+            31,
+            32
+          ]
+        },
+        {
+          "zone": "Z12_BODY",
+          "page_span": [
+            2,
+            6
+          ],
+          "block_span": [
+            33,
+            61
+          ]
+        },
+        {
+          "zone": "Z1_CITATION_BLOCK",
+          "page_span": [
+            6,
+            6
+          ],
+          "block_span": [
+            63,
+            63
+          ]
+        },
+        {
+          "zone": "Z12_BODY",
+          "page_span": [
+            7,
+            8
+          ],
+          "block_span": [
+            66,
+            81
+          ]
+        },
+        {
+          "zone": "Z1_CITATION_BLOCK",
+          "page_span": [
+            8,
+            8
+          ],
+          "block_span": [
+            82,
+            84
+          ]
+        },
+        {
+          "zone": "Z12_BODY",
+          "page_span": [
+            9,
+            9
+          ],
+          "block_span": [
+            87,
+            92
+          ]
+        },
+        {
+          "zone": "Z1_CITATION_BLOCK",
+          "page_span": [
+            9,
+            9
+          ],
+          "block_span": [
+            94,
+            94
+          ]
+        },
+        {
+          "zone": "Z12_BODY",
+          "page_span": [
+            10,
+            10
+          ],
+          "block_span": [
+            97,
+            98
+          ]
+        },
+        {
+          "zone": "Z13_OPERATIVE",
+          "page_span": [
+            10,
+            10
+          ],
+          "block_span": [
+            99,
+            101
+          ]
+        },
+        {
+          "zone": "Z14_BACK_MATTER",
+          "page_span": [
+            10,
+            10
+          ],
+          "block_span": [
+            102,
+            102
+          ]
+        }
+      ],
+      "semantic_units": [
+        {
+          "unit_id": "u001",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Kim Wansoo"
+        },
+        {
+          "unit_id": "u002",
+          "zone": "Z2_PARTIES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "v."
+        },
+        {
+          "unit_id": "u003",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "State of Uttar Pradesh & Ors."
+        },
+        {
+          "unit_id": "u004",
+          "zone": "Z3_CASE_NUMBERS",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "(Criminal Appeal No. 15 of 2025)"
+        },
+        {
+          "unit_id": "u005",
+          "zone": "Z4_DATE_LINE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "02 January 2025"
+        },
+        {
+          "unit_id": "u006",
+          "zone": "Z5_CORAM",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "[C.T. Ravikumar* and Sanjay Kumar, J.J.]"
+        },
+        {
+          "unit_id": "u007",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Issue for Consideration"
+        },
+        {
+          "unit_id": "u008",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Issue arose as regards invocation of extraordinary power u/Art. 226 of the Constitution to quash criminal proceedings."
+        },
+        {
+          "unit_id": "u009",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Headnotes†"
+        },
+        {
+          "unit_id": "u010",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Constitution of India – Art.226 – Code of Criminal Procedure, 1973 – s.482 – Quashing of criminal proceedings – Invocation of extraordinary power u/Art.226 – FIR registered u/ss.406, 420, 323, 504, 506 and 120-B IPC against the accused, including the appellant-foreign national and Project Manager for defaulting in payment to the company – Appellant sought quashing of FIR – However, the High Court refused to quash FIR – Correctness:"
+        },
+        {
+          "unit_id": "u011",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "Held: Normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court u/s. 482 – But that does not mean that it could not be done only in invocation of the extraordinary power u/Art. 226 – Extraordinary power u/Art. 226 or the inherent power u/s. 482 could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice – On facts, the High Court erred in refusing to exercise the extraordinary power u/Art. 226 to quash the FIR and all further proceedings in pursuance thereof, qua the appellant – Perusal of the FIR would reveal that the same did not disclose commission of offence as alleged without anything being added to the recitals thereof – Besides the vague allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant – In such circumstances, asking the appellant to stand the trial would be nothing but an abuse of process of law and as such,"
+        },
+        {
+          "unit_id": "u012",
+          "zone": "Z7_HEADNOTE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 0,
+          "text": "* Author"
+        },
+        {
+          "unit_id": "u013",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Digital Supreme Court Reports"
+        },
+        {
+          "unit_id": "u014",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "non-interference by refusing to exercise the power to quash the FIR and further proceedings based thereon, would result in miscarriage of justice – Judgment passed by the High Court set aside – FIR and all further proceedings pursuant thereto, qua the appellant quashed and set aside. [Paras 6, 10, 12-14]"
+        },
+        {
+          "unit_id": "u015",
+          "zone": "Z8_CASES_CITED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Case Law Cited"
+        },
+        {
+          "unit_id": "u016",
+          "zone": "Z1_CITATION_BLOCK",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "State of Haryana and Ors. v. Bhajan Lal and Ors. 1990 INSC 363 : [1990] Supp. 3 SCR 259 : AIR 1992 SC 604; Pepsi Foods Ltd. and Anr. v. Special Judicial Magistrate and Ors. 1997 INSC 714 : [1997] Supp. 5 SCR 12 : AIR 1998 SC 128; Eastern Spg. Mills v. Rajiv Poddar, AIR 1985 SC 1668; State of A.P. v. Golconda Linga Swamy 2004 INSC 404 : [2004] Supp. 3 SCR 147 : (2004) 6 SCC 522; Mohammad Wajid and Another. v. State of U.P. and Anr., 2023 INSC 683: [2023] 11 SCR 313 : 2023 SCC Online SC 951 – referred to."
+        },
+        {
+          "unit_id": "u017",
+          "zone": "Z9_ACTS_KEYWORDS",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "List of Acts"
+        },
+        {
+          "unit_id": "u018",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Constitution of India; Code of Criminal Procedure, 1973; Penal Code, 1860."
+        },
+        {
+          "unit_id": "u019",
+          "zone": "Z9_ACTS_KEYWORDS",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "List of Keywords"
+        },
+        {
+          "unit_id": "u020",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Invocation of extraordinary power u/Art. 226; Quashing of criminal proceedings; Foreign national; Default in payment; Quashing of FIR; Inherent power of the High Court u/s. 482 CrPC; Extraordinary power u/Art. 226; Abuse of process; Vague allegations; Project Manager; Miscarriage of justice."
+        },
+        {
+          "unit_id": "u021",
+          "zone": "Z10_PROCEDURAL",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Case Arising From"
+        },
+        {
+          "unit_id": "u022",
+          "zone": "Z10_PROCEDURAL",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "CRIMINAL APPELLATE JURISDICTION: Criminal Appeal No. 15 of 2025"
+        },
+        {
+          "unit_id": "u023",
+          "zone": "Z10_PROCEDURAL",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "From the Judgment and Order dated 26.08.2020 of the High Court of Judicature at Allahabad in CRLMWP No. 8063 of 2020"
+        },
+        {
+          "unit_id": "u024",
+          "zone": "Z11_APPEARANCES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Appearances for Parties"
+        },
+        {
+          "unit_id": "u025",
+          "zone": "Z11_APPEARANCES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "M. Shoeb Alam, Sr. Adv., Talha Abdul Rahman, M. Shaz Khan, Adnan Yousuf, Advs. for the Appellant."
+        },
+        {
+          "unit_id": "u026",
+          "zone": "Z11_APPEARANCES",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 1,
+          "text": "Pallav Shishodia, Sr. Adv., Divyesh Pratap Singh, Rajat Singh, Andleeb Naqvi, Sarthak Chandra, Arun Pratap Singh Rajawat, Danish Zubair Khan, Dr. Lokendra Malik, Advs. for the Respondents."
+        },
+        {
+          "unit_id": "u027",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "Kim Wansoo v. State of Uttar Pradesh & Ors."
+        },
+        {
+          "unit_id": "u028",
+          "zone": "Z15_UNCLASSIFIED",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 2,
+          "text": "Judgment / Order of the Supreme Court"
+        },
+        {
+          "unit_id": "u029",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 2,
+          "text": "Judgment\nC.T. Ravikumar, J."
+        },
+        {
+          "unit_id": "u030",
+          "zone": "Z12_BODY",
+          "para_no": "1",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "procedural_history",
+          "is_quote": false,
+          "page": 2,
+          "text": "1. Leave granted."
+        },
+        {
+          "unit_id": "u031",
+          "zone": "Z12_BODY",
+          "para_no": "2",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "statute_extract",
+          "is_quote": true,
+          "page": 2,
+          "text": "2. This appeal by special leave is directed against the judgment dated 26.08.2020 in Criminal Misc. Writ Petition No.8063 of 2020 passed by the High Court of Judicature at Allahabad, refusing to quash FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut. Furthermore, it was ordered thereunder thus: -\n“However, considering the allegations made in the FIR, the provisions of Section 157, Cr. P.C. and the view taken by the Apex Court in the case of Joginder Kumar v. State of U.P. 1994, Cr.L.J. 1981, it is directed that the petitioner shall not be arrested in the above case, till the credible evidence is not available against him during the investigation or till the submission of Police Report under Section 173(2), Cr. P.C., whichever is earlier.”"
+        },
+        {
+          "unit_id": "u032",
+          "zone": "Z12_BODY",
+          "para_no": "3",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 2,
+          "text": "3. On 14.10.2020, this Court issued notice and also stayed further proceedings based on the subject FIR. The said order is still in force."
+        },
+        {
+          "unit_id": "u033",
+          "zone": "Z12_BODY",
+          "para_no": "4",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "statute_extract",
+          "is_quote": true,
+          "page": 2,
+          "text": "4. The facts leading to the impugned judgment read as under: -\nHyundai Motor India Limited (for brevity, 'HMIL' only) awarded a contract for construction and development of a project work namely, Gurgaon, HMI Project, R.C. Works (hereafter referred to as, 'the project') to Hyundai Engineering & Construction India LLP (for short, 'HEC India LLP'). Agreement dated 20.10.2017 was executed therefor, between the said companies and the appellant herein was the Project Manager of HEC India LLP. He is a foreign national. HEC India LLP, sub-contracted the work to KOTEC Automotive Services India Private Limited (for short, 'KOTEC') which in turn sub-contracted the RC constructions work to M/s. YSSS India Construction (for short, 'YSSS') and 'YSSS' further sub-contracted with M/s R.T. Construction, which is the complainant's (respondent No.4 herein) entity, to obtain manpower. It is alleged in the subject FIR that 'YSSS' in connivance with the other accused defaulted payment to the complainant's company. The subject FIR was registered under Sections 406, 420,\nDigital Supreme Court Reports\n323, 504, 506 and 120-B of the Indian Penal Code, 1860 (hereafter, 'the IPC') against the accused, including the appellant herein on the allegation that 'YSSS', in connivance with the other accused defaulted payment to the company to the tune of Rs.9 Crores. Pursuant to the lodgement of the FIR, the appellant received notices dated nil, on 06.08.2020 and 09.09.2020, issued under Section 91 of the Code of Criminal Procedure, 1973 (hereafter, 'the Cr.P.C.') calling upon him to produce certain documents. Though, the appellant produced documents in his possession before the Investigating Officer, he got further notices insisting for production of more documents which, according to him, are not in his possession. It is in the aforesaid circumstances and raising various contentions that the appellant approached the High Court seeking quasnment of the FIR, which is produced in these proceedings as Annexure P-9."
+        },
+        {
+          "unit_id": "u034",
+          "zone": "Z12_BODY",
+          "para_no": "5",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 3,
+          "text": "5. Multifarious contentions have been raised, unsuccessfully, by the appellant to support his prayer for quashemnt of the subject FIR before the High Court. He reiterated such contentions before us, as well. But before dealing with such contentions, as also the challenge against the impugned judgment it is only apposite to refer to the relevant recitals from the subject FIR, which read as follows: -\n\"About all aforementioned people conniving with intention to cause loss to the Applicant and to make gain for themselves, hatching criminal conspiracy, committing cheating, fraud and. forgery against the Applicant and misappropriating Applicant's money - Hon'ble Sir, This is to submit that Applicant Tahir, Partner M/s RT Construction, 202 B/9, Ground Floor, Thatwari Complex, Westend Road, Near Meerut Public School, Meerut ant, Meerut has been doing his) business from a long time. The Applicant has been doing business of construction for approximately the last 30 years. Applicant's brother Nasir and Partner Ravindra to look after the said business along with the Applicant. Applicant has been providing various services in construction including providing services of skilled and unskilled labourers to other companies. Aforementioned No. - 6 SEUNG HWI, HER (Managing Director) YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS), which is a subsidiary company of the main company MS HUNDAI MOTOR\nKim Wansoo v. State of Uttar Pradesh & Ors. INDIA GROUP, had issued a work order to the Applicant on 15.06.2018 because the Applicant has been providing labourers to Korean company for long time. Therefore, on basis of Applicant's good will, aforementioned people sent work order on Applicant's mail ID, photo copy of which was sent to the Applicant at bis. house at Meerut by the aforementioned person) through their employee."
+        },
+        {
+          "unit_id": "u035",
+          "zone": "Z12_BODY",
+          "para_no": "5",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 3,
+          "text": "[Quote continued, para 5] Applicant finalized final rates after discussing with all aforementioned persons and after the officers of aforementioned company agreed to it, contract was drafted in Meerut and work was assigned. Applicant's company provided labourers as per requirements of the aforementioned company from August 2018 till 2019, for which the Applicant made bills on time to time and gave to the aforementioned persons. The Bill was to the tune of approximately Rs 9 crore, of which the aforementioned company paid Rs.1,70,51,000/- to the Applicant from time to time. Thereafter, while misleading the Applicant, additional work to the tune of Rs 8,31,94,200/- was done. The Applicant gave good performance because the Applicant felt that it was a foreign company and India should not be maligned. After the work was completed, M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) issued cheques of approximately Rs.8,31,94,200/- in favour of Applicant's partnership firm, all of which were dishonoured. The Applicant complained to M/S HUNDAI MOTOR INDIA, which is the main company, on which M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) was summoned and a reconciliation was made not to file any case and now our other company. MS KOTEC AUTOMOTIVE SERVICE INDIA (P) LTD shall make payment to you because M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) had largest liability towards the Applicant, which was to the tune of approximately Rs 8,31,94,200/- aforementioned company M/S HUNDAI MOTOR INDIA settled payments of 16 persons along with the Applicant and while accepting its responsibility nominated M/S Khaan OTEC AUTOMOTIVE SERVICE INDIA (P) LTD, which is a part of aforementioned company, to handle moneys. Officers\nDigital Supreme Court Reports\nof aforementioned company agreed that now payment of only Rs. 7,67,30,826/- shall be done to Applicant, to which the Applicant agreed."
+        },
+        {
+          "unit_id": "u036",
+          "zone": "Z12_BODY",
+          "para_no": "5",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 3,
+          "text": "[Quote continued, para 5] Of this, 40 per cent payment was to be done by the aforementioned company immediately and the remaining payment was to be made after two months. Officers of aforementioned companies reduced this reconciliation in writing and gave a copy of it to the Applicant and also gave two cheques of Rs. 61,38,446/- and Rs 2,45,53,864/- on 30.11.2019, of which cheque of Rs 61,38,446/- was encashed and the remaining cheque of Rs.2,45,53,864/- was dishonoured. The Applicant kept on visiting the aforementioned persons repeatedly but all aforementioned persons kept on giving excuses and avoiding the Applicant. Applicant and Applicant's brother Nasir went to the. office of aforementioned persons on 03.10.2019 to demand payment but the aforementioned persons misbehaved with Applicant, his brother and partner Ravindra Kumar, subjected them to obscenities and issued threat to kill them if they went there again. Also, there was no reply to several phone calls made. Applicant's brother Nasir Ali Khan kept on visiting the office of aforementioned persons for remaining amount but \"the aforementioned persons did not give any money to Applicant and his brother Nasir Ali Khan. Instead, on last visit to the office of aforementioned persons, aforementioned persons assaulted and abused Applicant's brother, as; result of which applicant's brother suffered serious trauma and because of which Applicant's brother Nasir Ali Khan passed away on 30.01.2020. Applicant has proof of acts 'of aforementioned persons in the form of documents in his safe custody, all of which are enclosed to the Application. All aforementioned persons have indulged in criminal conspiracy and forged documents through their company to commit cheating, fraud and misappropriation against Applicant-and other persons. Applicant has lodged complaint in aforementioned matter at Sadar Bazar Police Station but no action has been taken till this date."
+        },
+        {
+          "unit_id": "u037",
+          "zone": "Z12_BODY",
+          "para_no": "5",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 3,
+          "text": "[Quote continued, para 5] Therefore, request is being made to Hon'ble Sir to kindly order Officer In-Charge of Sadar Bazar Police Station to register case against aforementioned persons\nKim Wansoo v. State of Uttar Pradesh & Ors.\nunder aforementioned sections and take stringent legal action against them and to help the Applicant to recover aforementioned amount from the aforementioned persons.\"\n(underline supplied)"
+        },
+        {
+          "unit_id": "u038",
+          "zone": "Z12_BODY",
+          "para_no": "6",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "statute_extract",
+          "is_quote": true,
+          "page": 6,
+          "text": "6. It is worthwhile to refer to some of the decisions of this Court in regard to the power of the High Court to quash criminal proceedings before considering the rival contentions with reference to the allegations made in the subject FIR, as extracted above. It is true that normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court under Section 482, Cr.P.C. But certainly, that does not mean that it could not be done only in invocation of the extraordinary power under Article 226 of the Constitution of India. This position was made clear by this Court in State of Haryana and Ors. v. Bhajan Lal and Ors. \\( ^{1} \\)  After considering the statutory provisions of Cr.P.C. and the earlier decisions of this Court, in the said decision this Court held that in the following categories of cases, the extraordinary power under Article 226 or the inherent power under Section 482, Cr. P.C. could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice. This Court went on to observe and hold that it might not be possible to lay down any precise, clearly defined and sufficiently channelised and inflexible guidelines or rigid formula and exhaustive list of myriad kinds of cases wherein such power should be exercised and encapsulate the following cases falling under such categories: -\n\"102. In the backdrop of the interpretation of the various relevant provisions of the Code under Chapter XIV and of the principles of law enunciated by this Court in a series of decisions relating to the exercise of the extraordinary power under Article 226 or the inherent powers under Section 482 of the Code which we have extracted and reproduced above, we give the following categories of cases by way of illustration wherein such power could be exercised either to prevent abuse of the process of any court or otherwise to secure the ends of justice,"
+        },
+        {
+          "unit_id": "u039",
+          "zone": "Z1_CITATION_BLOCK",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 6,
+          "text": "1990 INSC 363 : [1990] Supp. 3 SCR 259 : AIR 1992 SC 604;"
+        },
+        {
+          "unit_id": "u040",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "statute_extract",
+          "is_quote": true,
+          "page": 7,
+          "text": "Digital Supreme Court Reports\nthough it may not be possible to lay down any precise, clearly defined and sufficiently channelised and inflexible guidelines or rigid formulae and to give an exhaustive list of myriad kinds of cases wherein such power should be exercised. (1) Where the allegations made in the first information report or the complaint, even if they are taken at their face value and accepted in their entirety do not prima facie constitute any offence or make out a case against the accused. (2) Where the allegations in the first information report and other materials, if any, accompanying the FIR do not disclose a cognizable offence, justifying an investigation by police officers under Section 156(1) of the Code except under an order of a Magistrate within the purview of Section 155(2) of the Code. (3) Where the uncontroverted allegations made in the FIR or complaint and the evidence collected in support of the same do not disclose the commission of any offence and make out a case against the accused. (4) Where, the allegations in the FIR do not constitute a cognizable offence but constitute only a non-cognizable offence, no investigation is permitted by a police officer without an order of a Magistrate as contemplated under Section 155(2) of the Code. (5) Where the allegations made in the FIR or complaint are so absurd and inherently improbable on the basis of which no prudent person can ever reach a just conclusion that there is sufficient ground for proceeding against the accused. (6) Where there is an express legal bar engrafted in any of the provisions of the Code or the concerned Act (under which a criminal proceeding is instituted) to the institution and continuance of the proceedings and/or where there is a specific provision in the Code or the concerned Act, providing efficacious redress for the grievance of the aggrieved party. Kim Wansoo v. State of Uttar Pradesh & Ors."
+        },
+        {
+          "unit_id": "u041",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": true,
+          "page": 7,
+          "text": "[Quote continued] (7) Where a criminal proceeding is manifestly attended with mala fide and/or where the proceeding is maliciously instituted with an ulterior motive for wreaking vengeance on the accused and with a view to spite him due to private and personal grudge."
+        },
+        {
+          "unit_id": "u042",
+          "zone": "Z12_BODY",
+          "para_no": "7",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 8,
+          "text": "7. The said position was reiterated by this Court in Pepsi Foods Ltd. and Anr. v. Special Judicial Magistrate and Ors. \\( ^{2} \\)  This Court held therein that the High Court could exercise its power of judicial review in criminal matters and it could exercise this power either under Article 226 of the Constitution or under Section 482, Cr. P.C. to prevent abuse of the process of the Court or to secure the ends of justice. Furthermore, it was held that exercise of that power would depend upon the facts and circumstances of each case."
+        },
+        {
+          "unit_id": "u043",
+          "zone": "Z12_BODY",
+          "para_no": "8",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 8,
+          "text": "8. In regard to quashing of criminal proceedings at the investigation stage itself, this Court in Eastern Spg. Mills v. Rajiv Poddar, \\( ^{3} \\) held that the High Court could interfere with the investigation, if non-interference would result in miscarriage of justice."
+        },
+        {
+          "unit_id": "u044",
+          "zone": "Z12_BODY",
+          "para_no": "9",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "conclusion",
+          "is_quote": false,
+          "page": 8,
+          "text": "9. In State of A.P. v. Golconda Linga Swamy, \\( ^{4} \\) this Court again held that where an FIR did not disclose the commission of an offence without anything being added or subtracted from the recitals thereof, the said FIR could be quashed."
+        },
+        {
+          "unit_id": "u045",
+          "zone": "Z12_BODY",
+          "para_no": "10",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 8,
+          "text": "10. We have already extracted the relevant recitals in the subject FIR. Despite our microscopic examination of the allegations raised thereunder, except some vague allegations, no specific allegation could be seen made against the appellant herein or against the company by name ‘HEC India LLP’ wherein he was the Project Manager. That apart, a scanning of the subject FIR would reveal that after making some allegations, the complainant viz., the 4 \\( ^{th} \\) respondent herein sought for registration of a case against the persons named therein, including the appellant herein to help the complainant/appellant herein to recover the amount mentioned therein. In this context, it is to be seen that the allegations therein would reveal that the complaint of committing default in payment"
+        },
+        {
+          "unit_id": "u046",
+          "zone": "Z1_CITATION_BLOCK",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 8,
+          "text": "2 1997 INSC 714 : [1997] Supp. 5 SCR 12 : AIR 1998 SC 128;"
+        },
+        {
+          "unit_id": "u047",
+          "zone": "Z1_CITATION_BLOCK",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 8,
+          "text": "3 AIR 1985 SC 1668"
+        },
+        {
+          "unit_id": "u048",
+          "zone": "Z1_CITATION_BLOCK",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 8,
+          "text": "4 2004 INSC 404 : [2004] Supp. 3 SCR 147 : (2004) 6 SCC 522;"
+        },
+        {
+          "unit_id": "u049",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 9,
+          "text": "Digital Supreme Court Reports\nof an amount around Rs.9 Crores was not made against the appellant herein or against the company in which he was the Project Manager, whereas it was made against a different company/different companies."
+        },
+        {
+          "unit_id": "u050",
+          "zone": "Z12_BODY",
+          "para_no": "11",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "statute_extract",
+          "is_quote": true,
+          "page": 9,
+          "text": "11. In the contextual situation, it is also relevant to refer to the decision of this Court in Mohammad Wajid and Another. v. State of U.P. and Anr., \\( ^{5} \\) whereunder this Court, in so far as it is relevant, held thus: -\n\"34......it will not be just enough for the Court to look into the averments made in the FIR/complaint alone for the purpose of ascertaining whether the necessary ingredients to constitute the alleged offence are disclosed or not. In frivolous or vexatious proceedings, the Court owes a duty to look into many other attending circumstances emerging from the record of the case over and above the averments and, if need be, with due care and circumspection try to read in between the lines. The Court while exercising its jurisdiction under Section 482 of the CrPC or Article 226 of the Constitution need not restrict itself only to the stage of a case but is empowered to take into account the overall circumstances leading to the initiation/registration of the case as well as the materials collected in the course of investigation....\""
+        },
+        {
+          "unit_id": "u051",
+          "zone": "Z12_BODY",
+          "para_no": "12",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 9,
+          "text": "12. On judging the case on hand with reference to the allegations extracted hereinbefore, in the light of the decisions referred supra, we have absolutely no hesitation to hold that the High Court clearly erred in refusing to exercise the extraordinary power under Article 226 of the Constitution of India to quash the subject FIR No.64/2020 and all further proceedings in pursuance thereof, qua the appellant."
+        },
+        {
+          "unit_id": "u052",
+          "zone": "Z12_BODY",
+          "para_no": "13",
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 9,
+          "text": "13. A perusal of the subject FIR would reveal that the same did not disclose commission of offence(s) as alleged without anything being added to the recitals thereof. That apart, besides the vague allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant. In such circumstances, asking the appellant to stand the"
+        },
+        {
+          "unit_id": "u053",
+          "zone": "Z1_CITATION_BLOCK",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 9,
+          "text": "2023 INSC 683 : [2023] 11 SCR 313 : 2023 SCC Online SC 951;"
+        },
+        {
+          "unit_id": "u054",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 10,
+          "text": "Kim Wansoo v. State of Uttar Pradesh & Ors."
+        },
+        {
+          "unit_id": "u055",
+          "zone": "Z12_BODY",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 10,
+          "text": "trial will be nothing but an abuse of process of law and as such, non-interference by refusing to exercise the power to quash the FIR and further proceedings based thereon, would result in miscarriage of justice."
+        },
+        {
+          "unit_id": "u056",
+          "zone": "Z13_OPERATIVE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "conclusion",
+          "is_quote": false,
+          "page": 10,
+          "text": "14. In such circumstances, this appeal is liable to be allowed and resultantly it is allowed and the judgment dated 26.08.2020 in Criminal Misc. Writ Petition No.8063 of 2020 is set aside. As a necessary sequel, the subject FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut and all further proceedings pursuant thereto, qua the appellant stand quashed and set aside."
+        },
+        {
+          "unit_id": "u057",
+          "zone": "Z13_OPERATIVE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "reasoning",
+          "is_quote": false,
+          "page": 10,
+          "text": "15. Pending application(s), if any, shall stand dispose of."
+        },
+        {
+          "unit_id": "u058",
+          "zone": "Z13_OPERATIVE",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": "conclusion",
+          "is_quote": false,
+          "page": 10,
+          "text": "Result of the case: Appeal allowed."
+        },
+        {
+          "unit_id": "u059",
+          "zone": "Z14_BACK_MATTER",
+          "para_no": null,
+          "anchors": [],
+          "pinpoints": [],
+          "role": null,
+          "is_quote": false,
+          "page": 10,
+          "text": "\\( ^{†} \\) Headnotes prepared by: Nidhi Jain"
+        }
+      ],
+      "chunks": [
+        {
+          "uuid": "9efbdc06-3e3f-4922-9420-5cbf65e336c6",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u001"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Kim Wansoo",
+          "char_len": 10
+        },
+        {
+          "uuid": "996e541b-c6c4-4497-b060-5b2f8ad30924",
+          "level": "small",
+          "parent_uuid": "9efbdc06-3e3f-4922-9420-5cbf65e336c6",
+          "unit_ids": [
+            "u001"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Kim Wansoo",
+          "char_len": 10
+        },
+        {
+          "uuid": "71453714-5a20-47cd-9e3c-c58e1da70b08",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u002"
+          ],
+          "zone": "Z2_PARTIES",
+          "para_range": null,
+          "text": "v.",
+          "char_len": 2
+        },
+        {
+          "uuid": "4e24deab-ab0c-49b8-8575-cd906aede026",
+          "level": "small",
+          "parent_uuid": "71453714-5a20-47cd-9e3c-c58e1da70b08",
+          "unit_ids": [
+            "u002"
+          ],
+          "zone": "Z2_PARTIES",
+          "para_range": null,
+          "text": "v.",
+          "char_len": 2
+        },
+        {
+          "uuid": "a9467507-48b7-4ad4-911e-9c4f07296e08",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u003"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "State of Uttar Pradesh & Ors.",
+          "char_len": 29
+        },
+        {
+          "uuid": "ed5396d8-ca0e-4a69-a300-0ab59712cb11",
+          "level": "small",
+          "parent_uuid": "a9467507-48b7-4ad4-911e-9c4f07296e08",
+          "unit_ids": [
+            "u003"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "State of Uttar Pradesh & Ors.",
+          "char_len": 29
+        },
+        {
+          "uuid": "b94d20bd-e359-4cf1-8eba-42d18a4575c8",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u004"
+          ],
+          "zone": "Z3_CASE_NUMBERS",
+          "para_range": null,
+          "text": "(Criminal Appeal No. 15 of 2025)",
+          "char_len": 32
+        },
+        {
+          "uuid": "6a8c0ebe-6e1d-495d-99c1-091c6afc5cc0",
+          "level": "small",
+          "parent_uuid": "b94d20bd-e359-4cf1-8eba-42d18a4575c8",
+          "unit_ids": [
+            "u004"
+          ],
+          "zone": "Z3_CASE_NUMBERS",
+          "para_range": null,
+          "text": "(Criminal Appeal No. 15 of 2025)",
+          "char_len": 32
+        },
+        {
+          "uuid": "5acff02c-4254-41da-81a0-4903a482b305",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u005"
+          ],
+          "zone": "Z4_DATE_LINE",
+          "para_range": null,
+          "text": "02 January 2025",
+          "char_len": 15
+        },
+        {
+          "uuid": "b305e8b8-4bef-4036-a7f8-0432683aaa59",
+          "level": "small",
+          "parent_uuid": "5acff02c-4254-41da-81a0-4903a482b305",
+          "unit_ids": [
+            "u005"
+          ],
+          "zone": "Z4_DATE_LINE",
+          "para_range": null,
+          "text": "02 January 2025",
+          "char_len": 15
+        },
+        {
+          "uuid": "e3f4c18c-4ede-4fdd-9e1e-d55c45ef37e5",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u006"
+          ],
+          "zone": "Z5_CORAM",
+          "para_range": null,
+          "text": "[C.T. Ravikumar* and Sanjay Kumar, J.J.]",
+          "char_len": 40
+        },
+        {
+          "uuid": "03a41ae9-6b6b-4cc9-a9ee-58bb5dcc5e6b",
+          "level": "small",
+          "parent_uuid": "e3f4c18c-4ede-4fdd-9e1e-d55c45ef37e5",
+          "unit_ids": [
+            "u006"
+          ],
+          "zone": "Z5_CORAM",
+          "para_range": null,
+          "text": "[C.T. Ravikumar* and Sanjay Kumar, J.J.]",
+          "char_len": 40
+        },
+        {
+          "uuid": "71bcc22f-be13-4803-a04d-a5130442da7e",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u007"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Issue for Consideration",
+          "char_len": 23
+        },
+        {
+          "uuid": "527425f4-b780-48ae-9733-8ff90e1ecaf3",
+          "level": "small",
+          "parent_uuid": "71bcc22f-be13-4803-a04d-a5130442da7e",
+          "unit_ids": [
+            "u007"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Issue for Consideration",
+          "char_len": 23
+        },
+        {
+          "uuid": "21562225-be76-47e8-a6c3-76d421af5f82",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u008"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Issue arose as regards invocation of extraordinary power u/Art. 226 of the Constitution to quash criminal proceedings.",
+          "char_len": 118
+        },
+        {
+          "uuid": "9dfae3f7-673c-4fa6-b88c-eeed6c10cf24",
+          "level": "small",
+          "parent_uuid": "21562225-be76-47e8-a6c3-76d421af5f82",
+          "unit_ids": [
+            "u008"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Issue arose as regards invocation of extraordinary power u/Art. 226 of the Constitution to quash criminal proceedings.",
+          "char_len": 118
+        },
+        {
+          "uuid": "a16c0ea9-02a8-49ee-baf6-85ad54ae92a7",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u009"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Headnotes†",
+          "char_len": 10
+        },
+        {
+          "uuid": "60d358f3-9303-441c-be5f-dcdfcea4996b",
+          "level": "small",
+          "parent_uuid": "a16c0ea9-02a8-49ee-baf6-85ad54ae92a7",
+          "unit_ids": [
+            "u009"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Headnotes†",
+          "char_len": 10
+        },
+        {
+          "uuid": "9cfed160-3fdb-4bd3-b8d5-cf13ae879e99",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u010"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Constitution of India – Art.226 – Code of Criminal Procedure, 1973 – s.482 – Quashing of criminal proceedings – Invocation of extraordinary power u/Art.226 – FIR registered u/ss.406, 420, 323, 504, 506 and 120-B IPC against the accused, including the appellant-foreign national and Project Manager for defaulting in payment to the company – Appellant sought quashing of FIR – However, the High Court refused to quash FIR – Correctness:",
+          "char_len": 435
+        },
+        {
+          "uuid": "99829f9c-0958-4a5a-97b4-26df5dbf828a",
+          "level": "small",
+          "parent_uuid": "9cfed160-3fdb-4bd3-b8d5-cf13ae879e99",
+          "unit_ids": [
+            "u010"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Constitution of India – Art.226 – Code of Criminal Procedure, 1973 – s.482 – Quashing of criminal proceedings – Invocation of extraordinary power u/Art.226 – FIR registered u/ss.406, 420, 323, 504, 506 and 120-B IPC against the accused, including the appel",
+          "char_len": 256
+        },
+        {
+          "uuid": "dd387af2-25d9-4e56-89f5-f1a588ed93ae",
+          "level": "small",
+          "parent_uuid": "9cfed160-3fdb-4bd3-b8d5-cf13ae879e99",
+          "unit_ids": [
+            "u010"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "lant-foreign national and Project Manager for defaulting in payment to the company – Appellant sought quashing of FIR – However, the High Court refused to quash FIR – Correctness:",
+          "char_len": 179
+        },
+        {
+          "uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u011",
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Held: Normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court u/s. 482 – But that does not mean that it could not be done only in invocation of the extraordinary power u/Art. 226 – Extraordinary power u/Art. 226 or the inherent power u/s. 482 could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice – On facts, the High Court erred in refusing to exercise the extraordinary power u/Art. 226 to quash the FIR and all further proceedings in pursuance thereof, qua the appellant – Perusal of the FIR would reveal that the same did not disclose commission of offence as alleged without anything being added to the recitals thereof – Besides the vague allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant – In such circumstances, asking the appellant to stand the trial would be nothing but an abuse of process of law and as such,\n\n* Author",
+          "char_len": 1074
+        },
+        {
+          "uuid": "0fc9c1e4-e7bf-4229-93a4-64abdbab00c0",
+          "level": "small",
+          "parent_uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "Held: Normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court u/s. 482 – But that does not mean that it could not be done only in invocation of the extraordinary power u/Art. ",
+          "char_len": 248
+        },
+        {
+          "uuid": "9fe17011-af6d-4ec7-a07a-53367e37fc19",
+          "level": "small",
+          "parent_uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "226 – Extraordinary power u/Art. 226 or the inherent power u/s. ",
+          "char_len": 64
+        },
+        {
+          "uuid": "98845640-bac4-4fe4-9060-09c300376f03",
+          "level": "small",
+          "parent_uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "482 could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice – On facts, the High Court erred in refusing to exercise the extraordinary power u/Art. ",
+          "char_len": 221
+        },
+        {
+          "uuid": "55eb2280-ad6c-4569-94e8-340447ab9b44",
+          "level": "small",
+          "parent_uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "226 to quash the FIR and all further proceedings in pursuance thereof, qua the appellant – Perusal of the FIR would reveal that the same did not disclose commission of offence as alleged without anything being added to the recitals thereof – Besides the va",
+          "char_len": 256
+        },
+        {
+          "uuid": "ee99dc3d-d45d-48b7-95b8-7f6dfc2ff7df",
+          "level": "small",
+          "parent_uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "unit_ids": [
+            "u011"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "gue allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant – In such circumstances, asking the appellant to stand the trial would be nothing but an abuse of process ",
+          "char_len": 256
+        },
+        {
+          "uuid": "1b194b02-ed29-40d7-8427-4b9c0dd4fd6c",
+          "level": "small",
+          "parent_uuid": "75f358e6-0bef-46d1-bf84-c08dc005a1cc",
+          "unit_ids": [
+            "u011",
+            "u012"
+          ],
+          "zone": "Z7_HEADNOTE",
+          "para_range": null,
+          "text": "of law and as such,\n\n* Author",
+          "char_len": 29
+        },
+        {
+          "uuid": "693fa8ad-e58e-4e1b-a811-63a73bb00f83",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u013",
+            "u014"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Digital Supreme Court Reports\n\nnon-interference by refusing to exercise the power to quash the FIR and further proceedings based thereon, would result in miscarriage of justice – Judgment passed by the High Court set aside – FIR and all further proceedings pursuant thereto, qua the appellant quashed and set aside. [Paras 6, 10, 12-14]",
+          "char_len": 336
+        },
+        {
+          "uuid": "8d9fb49d-e5df-4d6b-8cb4-b78f01fa6b39",
+          "level": "small",
+          "parent_uuid": "693fa8ad-e58e-4e1b-a811-63a73bb00f83",
+          "unit_ids": [
+            "u013",
+            "u014"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Digital Supreme Court Reports\n\nnon-interference by refusing to exercise the power to quash the FIR and further proceedings based thereon, would result in miscarriage of justice – Judgment passed by the High Court set aside – FIR and all further proceedings",
+          "char_len": 256
+        },
+        {
+          "uuid": "3bf99142-6989-4a4e-8228-b0417de4667d",
+          "level": "small",
+          "parent_uuid": "693fa8ad-e58e-4e1b-a811-63a73bb00f83",
+          "unit_ids": [
+            "u014"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": " pursuant thereto, qua the appellant quashed and set aside. [Paras 6, 10, 12-14]",
+          "char_len": 80
+        },
+        {
+          "uuid": "4e574001-dc5b-41b6-b2db-a388df6a2b4f",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u015"
+          ],
+          "zone": "Z8_CASES_CITED",
+          "para_range": null,
+          "text": "Case Law Cited",
+          "char_len": 14
+        },
+        {
+          "uuid": "487a5f93-baa8-4298-aa84-393a398acb27",
+          "level": "small",
+          "parent_uuid": "4e574001-dc5b-41b6-b2db-a388df6a2b4f",
+          "unit_ids": [
+            "u015"
+          ],
+          "zone": "Z8_CASES_CITED",
+          "para_range": null,
+          "text": "Case Law Cited",
+          "char_len": 14
+        },
+        {
+          "uuid": "80086fa3-d343-433e-933e-bdde3ad7573f",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u016"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "State of Haryana and Ors. v. Bhajan Lal and Ors. 1990 INSC 363 : [1990] Supp. 3 SCR 259 : AIR 1992 SC 604; Pepsi Foods Ltd. and Anr. v. Special Judicial Magistrate and Ors. 1997 INSC 714 : [1997] Supp. 5 SCR 12 : AIR 1998 SC 128; Eastern Spg. Mills v. Rajiv Poddar, AIR 1985 SC 1668; State of A.P. v. Golconda Linga Swamy 2004 INSC 404 : [2004] Supp. 3 SCR 147 : (2004) 6 SCC 522; Mohammad Wajid and Another. v. State of U.P. and Anr., 2023 INSC 683: [2023] 11 SCR 313 : 2023 SCC Online SC 951 – referred to.",
+          "char_len": 508
+        },
+        {
+          "uuid": "228dcd4f-a686-46bf-b3db-500ac358a11e",
+          "level": "small",
+          "parent_uuid": "80086fa3-d343-433e-933e-bdde3ad7573f",
+          "unit_ids": [
+            "u016"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "State of Haryana and Ors. v. Bhajan Lal and Ors. 1990 INSC 363 : [1990] Supp. 3 SCR 259 : AIR 1992 SC 604; Pepsi Foods Ltd. and Anr. v. Special Judicial Magistrate and Ors. 1997 INSC 714 : [1997] Supp. 5 SCR 12 : AIR 1998 SC 128; Eastern Spg. Mills v. ",
+          "char_len": 252
+        },
+        {
+          "uuid": "8bdc8842-a929-4521-97d0-ae7e74dc22c6",
+          "level": "small",
+          "parent_uuid": "80086fa3-d343-433e-933e-bdde3ad7573f",
+          "unit_ids": [
+            "u016"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "Rajiv Poddar, AIR 1985 SC 1668; State of A.P. v. Golconda Linga Swamy 2004 INSC 404 : [2004] Supp. 3 SCR 147 : (2004) 6 SCC 522; Mohammad Wajid and Another. v. State of U.P. and Anr., 2023 INSC 683: [2023] 11 SCR 313 : 2023 SCC Online SC 951 – referred to.",
+          "char_len": 256
+        },
+        {
+          "uuid": "49738144-21d7-4c86-8453-85caa4edf010",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u017"
+          ],
+          "zone": "Z9_ACTS_KEYWORDS",
+          "para_range": null,
+          "text": "List of Acts",
+          "char_len": 12
+        },
+        {
+          "uuid": "47805273-07fc-4082-baff-6ccb5aae6182",
+          "level": "small",
+          "parent_uuid": "49738144-21d7-4c86-8453-85caa4edf010",
+          "unit_ids": [
+            "u017"
+          ],
+          "zone": "Z9_ACTS_KEYWORDS",
+          "para_range": null,
+          "text": "List of Acts",
+          "char_len": 12
+        },
+        {
+          "uuid": "372c378d-0ffe-44b7-a626-bcc57a5b74f1",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u018"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Constitution of India; Code of Criminal Procedure, 1973; Penal Code, 1860.",
+          "char_len": 74
+        },
+        {
+          "uuid": "f98f2c1a-25d2-42b1-8819-2c43801c6bb4",
+          "level": "small",
+          "parent_uuid": "372c378d-0ffe-44b7-a626-bcc57a5b74f1",
+          "unit_ids": [
+            "u018"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Constitution of India; Code of Criminal Procedure, 1973; Penal Code, 1860.",
+          "char_len": 74
+        },
+        {
+          "uuid": "750a342b-68e3-492e-ae5e-fe7a43d23744",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z9_ACTS_KEYWORDS",
+          "para_range": null,
+          "text": "List of Keywords",
+          "char_len": 16
+        },
+        {
+          "uuid": "dac1d084-258e-4ece-953a-33966da332de",
+          "level": "small",
+          "parent_uuid": "750a342b-68e3-492e-ae5e-fe7a43d23744",
+          "unit_ids": [
+            "u019"
+          ],
+          "zone": "Z9_ACTS_KEYWORDS",
+          "para_range": null,
+          "text": "List of Keywords",
+          "char_len": 16
+        },
+        {
+          "uuid": "240c291e-309a-4785-8509-e0a04b4abc52",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u020"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Invocation of extraordinary power u/Art. 226; Quashing of criminal proceedings; Foreign national; Default in payment; Quashing of FIR; Inherent power of the High Court u/s. 482 CrPC; Extraordinary power u/Art. 226; Abuse of process; Vague allegations; Project Manager; Miscarriage of justice.",
+          "char_len": 292
+        },
+        {
+          "uuid": "a7447575-a5b1-4562-b190-73d377bcf48d",
+          "level": "small",
+          "parent_uuid": "240c291e-309a-4785-8509-e0a04b4abc52",
+          "unit_ids": [
+            "u020"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Invocation of extraordinary power u/Art. 226; Quashing of criminal proceedings; Foreign national; Default in payment; Quashing of FIR; Inherent power of the High Court u/s. 482 CrPC; Extraordinary power u/Art. 226; Abuse of process; Vague allegations; ",
+          "char_len": 252
+        },
+        {
+          "uuid": "c0583794-9faa-487b-bcdf-bc1e509316a6",
+          "level": "small",
+          "parent_uuid": "240c291e-309a-4785-8509-e0a04b4abc52",
+          "unit_ids": [
+            "u020"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Project Manager; Miscarriage of justice.",
+          "char_len": 40
+        },
+        {
+          "uuid": "784a9ebe-6716-4f30-b0b6-671b5ded5266",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u021",
+            "u022",
+            "u023"
+          ],
+          "zone": "Z10_PROCEDURAL",
+          "para_range": null,
+          "text": "Case Arising From\n\nCRIMINAL APPELLATE JURISDICTION: Criminal Appeal No. 15 of 2025\n\nFrom the Judgment and Order dated 26.08.2020 of the High Court of Judicature at Allahabad in CRLMWP No. 8063 of 2020",
+          "char_len": 200
+        },
+        {
+          "uuid": "8380d747-725d-4055-85de-5b83147c6be4",
+          "level": "small",
+          "parent_uuid": "784a9ebe-6716-4f30-b0b6-671b5ded5266",
+          "unit_ids": [
+            "u021",
+            "u022",
+            "u023"
+          ],
+          "zone": "Z10_PROCEDURAL",
+          "para_range": null,
+          "text": "Case Arising From\n\nCRIMINAL APPELLATE JURISDICTION: Criminal Appeal No. 15 of 2025\n\nFrom the Judgment and Order dated 26.08.2020 of the High Court of Judicature at Allahabad in CRLMWP No. 8063 of 2020",
+          "char_len": 200
+        },
+        {
+          "uuid": "6c20b9ab-8671-446d-9fa7-1c2307b3bee9",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u024",
+            "u025",
+            "u026"
+          ],
+          "zone": "Z11_APPEARANCES",
+          "para_range": null,
+          "text": "Appearances for Parties\n\nM. Shoeb Alam, Sr. Adv., Talha Abdul Rahman, M. Shaz Khan, Adnan Yousuf, Advs. for the Appellant.\n\nPallav Shishodia, Sr. Adv., Divyesh Pratap Singh, Rajat Singh, Andleeb Naqvi, Sarthak Chandra, Arun Pratap Singh Rajawat, Danish Zubair Khan, Dr. Lokendra Malik, Advs. for the Respondents.",
+          "char_len": 312
+        },
+        {
+          "uuid": "9968af61-d716-433b-b7ae-27b2ce49b4be",
+          "level": "small",
+          "parent_uuid": "6c20b9ab-8671-446d-9fa7-1c2307b3bee9",
+          "unit_ids": [
+            "u024",
+            "u025",
+            "u026"
+          ],
+          "zone": "Z11_APPEARANCES",
+          "para_range": null,
+          "text": "Appearances for Parties\n\nM. Shoeb Alam, Sr. Adv., Talha Abdul Rahman, M. Shaz Khan, Adnan Yousuf, Advs. for the Appellant.\n\nPallav Shishodia, Sr. ",
+          "char_len": 146
+        },
+        {
+          "uuid": "42fa717e-1c22-4508-9c4e-27dbd2149329",
+          "level": "small",
+          "parent_uuid": "6c20b9ab-8671-446d-9fa7-1c2307b3bee9",
+          "unit_ids": [
+            "u026"
+          ],
+          "zone": "Z11_APPEARANCES",
+          "para_range": null,
+          "text": "Adv., Divyesh Pratap Singh, Rajat Singh, Andleeb Naqvi, Sarthak Chandra, Arun Pratap Singh Rajawat, Danish Zubair Khan, Dr. Lokendra Malik, Advs. for the Respondents.",
+          "char_len": 166
+        },
+        {
+          "uuid": "de1a8435-3709-4cf7-897d-e96b285ab5d9",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u027",
+            "u028"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Kim Wansoo v. State of Uttar Pradesh & Ors.\n\nJudgment / Order of the Supreme Court",
+          "char_len": 82
+        },
+        {
+          "uuid": "24e9e6f3-1a3c-47bd-8732-bf79eac5198c",
+          "level": "small",
+          "parent_uuid": "de1a8435-3709-4cf7-897d-e96b285ab5d9",
+          "unit_ids": [
+            "u027",
+            "u028"
+          ],
+          "zone": "Z15_UNCLASSIFIED",
+          "para_range": null,
+          "text": "Kim Wansoo v. State of Uttar Pradesh & Ors.\n\nJudgment / Order of the Supreme Court",
+          "char_len": 82
+        },
+        {
+          "uuid": "f0a454c6-f21a-48b5-bb37-641b3842af25",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Judgment\nC.T. Ravikumar, J.",
+          "char_len": 27
+        },
+        {
+          "uuid": "606d37e5-c43f-4fdd-af96-49afe82de2a5",
+          "level": "small",
+          "parent_uuid": "f0a454c6-f21a-48b5-bb37-641b3842af25",
+          "unit_ids": [
+            "u029"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Judgment\nC.T. Ravikumar, J.",
+          "char_len": 27
+        },
+        {
+          "uuid": "56d326ab-a004-4fed-b553-9318eafdfe5d",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "1",
+          "text": "1. Leave granted.",
+          "char_len": 17
+        },
+        {
+          "uuid": "7ec78487-c022-4d08-bf4b-94a9280b0765",
+          "level": "small",
+          "parent_uuid": "56d326ab-a004-4fed-b553-9318eafdfe5d",
+          "unit_ids": [
+            "u030"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "1",
+          "text": "1. Leave granted.",
+          "char_len": 17
+        },
+        {
+          "uuid": "8df5442a-750a-4729-9b7a-d58eedc267af",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2",
+          "text": "2. This appeal by special leave is directed against the judgment dated 26.08.2020 in Criminal Misc. Writ Petition No.8063 of 2020 passed by the High Court of Judicature at Allahabad, refusing to quash FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut. Furthermore, it was ordered thereunder thus: -\n“However, considering the allegations made in the FIR, the provisions of Section 157, Cr. P.C. and the view taken by the Apex Court in the case of Joginder Kumar v. State of U.P. 1994, Cr.L.J. 1981, it is directed that the petitioner shall not be arrested in the above case, till the credible evidence is not available against him during the investigation or till the submission of Police Report under Section 173(2), Cr. P.C., whichever is earlier.”",
+          "char_len": 773
+        },
+        {
+          "uuid": "0764b92c-0a19-405e-ac0c-1cf4d90ba334",
+          "level": "small",
+          "parent_uuid": "8df5442a-750a-4729-9b7a-d58eedc267af",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2",
+          "text": "2. This appeal by special leave is directed against the judgment dated 26.08.2020 in Criminal Misc. ",
+          "char_len": 100
+        },
+        {
+          "uuid": "cd8392ed-c1e1-425a-b08f-226e99b31972",
+          "level": "small",
+          "parent_uuid": "8df5442a-750a-4729-9b7a-d58eedc267af",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2",
+          "text": "Writ Petition No.8063 of 2020 passed by the High Court of Judicature at Allahabad, refusing to quash FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut. Furthermore, it was ordered thereunder thus: ",
+          "char_len": 221
+        },
+        {
+          "uuid": "cf9996d2-b5f7-435a-ac8e-01c9f2910e32",
+          "level": "small",
+          "parent_uuid": "8df5442a-750a-4729-9b7a-d58eedc267af",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2",
+          "text": "-\n“However, considering the allegations made in the FIR, the provisions of Section 157, Cr. P.C. and the view taken by the Apex Court in the case of Joginder Kumar v. State of U.P. 1994, Cr.L.J. ",
+          "char_len": 195
+        },
+        {
+          "uuid": "89ffa9eb-75de-4826-8186-a89e4ecaea96",
+          "level": "small",
+          "parent_uuid": "8df5442a-750a-4729-9b7a-d58eedc267af",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2",
+          "text": "1981, it is directed that the petitioner shall not be arrested in the above case, till the credible evidence is not available against him during the investigation or till the submission of Police Report under Section 173(2), Cr. ",
+          "char_len": 229
+        },
+        {
+          "uuid": "ddb06ed1-f23a-4c79-bbb9-b3bd6b20cad6",
+          "level": "small",
+          "parent_uuid": "8df5442a-750a-4729-9b7a-d58eedc267af",
+          "unit_ids": [
+            "u031"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "2",
+          "text": "P.C., whichever is earlier.”",
+          "char_len": 28
+        },
+        {
+          "uuid": "54ae7b6d-bb61-4826-86ad-2ac810708fda",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u032"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "3",
+          "text": "3. On 14.10.2020, this Court issued notice and also stayed further proceedings based on the subject FIR. The said order is still in force.",
+          "char_len": 138
+        },
+        {
+          "uuid": "d4cffc76-ecd1-4ea2-a737-9e67ff666b9a",
+          "level": "small",
+          "parent_uuid": "54ae7b6d-bb61-4826-86ad-2ac810708fda",
+          "unit_ids": [
+            "u032"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "3",
+          "text": "3. On 14.10.2020, this Court issued notice and also stayed further proceedings based on the subject FIR. The said order is still in force.",
+          "char_len": 138
+        },
+        {
+          "uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "4. The facts leading to the impugned judgment read as under: -\nHyundai Motor India Limited (for brevity, 'HMIL' only) awarded a contract for construction and development of a project work namely, Gurgaon, HMI Project, R.C. Works (hereafter referred to as, 'the project') to Hyundai Engineering & Construction India LLP (for short, 'HEC India LLP'). Agreement dated 20.10.2017 was executed therefor, between the said companies and the appellant herein was the Project Manager of HEC India LLP. He is a foreign national. HEC India LLP, sub-contracted the work to KOTEC Automotive Services India Private Limited (for short, 'KOTEC') which in turn sub-contracted the RC constructions work to M/s. YSSS India Construction (for short, 'YSSS') and 'YSSS' further sub-contracted with M/s R.T. Construction, which is the complainant's (respondent No.4 herein) entity, to obtain manpower. It is alleged in the subject FIR that 'YSSS' in connivance with the other accused defaulted payment to the complainant's company. The subject FIR was registered under Sections 406, 420,\nDigital Supreme Court Reports\n323, 504, 506 and 120-B of the Indian Penal Code, 1860 (hereafter, 'the IPC') against the accused, including the appellant herein on the allegation that 'YSSS', in connivance with the other accused defaulted payment to the company to the tune of Rs.9 Crores. Pursuant to the lodgement of the FIR, the appellant received notices dated nil, on 06.08.2020 and 09.09.2020, issued under Section 91 of the Code of Criminal Procedure, 1973 (hereafter, 'the Cr.P.C.') calling upon him to produce certain documents. Though, the appellant produced documents in his possession before the Investigating Officer, he got further notices insisting for production of more documents which, according to him, are not in his possession. It is in the aforesaid circumstances and raising various contentions that the appellant approached the High Court seeking quasnment of the FIR, which is produced in these proceedings as Annexure P-9.",
+          "char_len": 2012
+        },
+        {
+          "uuid": "acf08bd0-aa11-47f2-820d-7dc64cba1174",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "4. The facts leading to the impugned judgment read as under: -\nHyundai Motor India Limited (for brevity, 'HMIL' only) awarded a contract for construction and development of a project work namely, Gurgaon, HMI Project, R.C. ",
+          "char_len": 223
+        },
+        {
+          "uuid": "cb40936e-95d3-4ef3-a588-ebfb74f742c7",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "Works (hereafter referred to as, 'the project') to Hyundai Engineering & Construction India LLP (for short, 'HEC India LLP'). ",
+          "char_len": 126
+        },
+        {
+          "uuid": "8f34b099-115b-42f7-9c55-0ba13a29fcf4",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "Agreement dated 20.10.2017 was executed therefor, between the said companies and the appellant herein was the Project Manager of HEC India LLP. He is a foreign national. ",
+          "char_len": 170
+        },
+        {
+          "uuid": "6dc64337-8714-4474-8234-7b8059c8c526",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "HEC India LLP, sub-contracted the work to KOTEC Automotive Services India Private Limited (for short, 'KOTEC') which in turn sub-contracted the RC constructions work to M/s. ",
+          "char_len": 174
+        },
+        {
+          "uuid": "918a6a3a-4d15-4cc3-84fa-e7d36a5d3f89",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "YSSS India Construction (for short, 'YSSS') and 'YSSS' further sub-contracted with M/s R.T. Construction, which is the complainant's (respondent No.4 herein) entity, to obtain manpower. ",
+          "char_len": 186
+        },
+        {
+          "uuid": "033ba557-bba1-4347-8ae4-2205520517a5",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "It is alleged in the subject FIR that 'YSSS' in connivance with the other accused defaulted payment to the complainant's company. ",
+          "char_len": 130
+        },
+        {
+          "uuid": "17b61ac9-931b-4d1d-8e95-0d801d2682cf",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "The subject FIR was registered under Sections 406, 420,\nDigital Supreme Court Reports\n323, 504, 506 and 120-B of the Indian Penal Code, 1860 (hereafter, 'the IPC') against the accused, including the appellant herein on the allegation that 'YSSS', in conniv",
+          "char_len": 256
+        },
+        {
+          "uuid": "6627cbc9-c90d-4200-a0f0-79007c3ddce2",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "ance with the other accused defaulted payment to the company to the tune of Rs.9 Crores. ",
+          "char_len": 89
+        },
+        {
+          "uuid": "7289578d-43b5-4bc3-9894-a9fe326e4c2d",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "Pursuant to the lodgement of the FIR, the appellant received notices dated nil, on 06.08.2020 and 09.09.2020, issued under Section 91 of the Code of Criminal Procedure, 1973 (hereafter, 'the Cr.P.C.') calling upon him to produce certain documents. ",
+          "char_len": 248
+        },
+        {
+          "uuid": "3043742d-c133-4570-af7e-2b31e21f356f",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "Though, the appellant produced documents in his possession before the Investigating Officer, he got further notices insisting for production of more documents which, according to him, are not in his possession. ",
+          "char_len": 211
+        },
+        {
+          "uuid": "dd91b287-9b35-4025-a9b1-2e12b9a8a650",
+          "level": "small",
+          "parent_uuid": "73be888d-404c-4431-9559-12a6c82fc7c0",
+          "unit_ids": [
+            "u033"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "4",
+          "text": "It is in the aforesaid circumstances and raising various contentions that the appellant approached the High Court seeking quasnment of the FIR, which is produced in these proceedings as Annexure P-9.",
+          "char_len": 199
+        },
+        {
+          "uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "5. Multifarious contentions have been raised, unsuccessfully, by the appellant to support his prayer for quashemnt of the subject FIR before the High Court. He reiterated such contentions before us, as well. But before dealing with such contentions, as also the challenge against the impugned judgment it is only apposite to refer to the relevant recitals from the subject FIR, which read as follows: -\n\"About all aforementioned people conniving with intention to cause loss to the Applicant and to make gain for themselves, hatching criminal conspiracy, committing cheating, fraud and. forgery against the Applicant and misappropriating Applicant's money - Hon'ble Sir, This is to submit that Applicant Tahir, Partner M/s RT Construction, 202 B/9, Ground Floor, Thatwari Complex, Westend Road, Near Meerut Public School, Meerut ant, Meerut has been doing his) business from a long time. The Applicant has been doing business of construction for approximately the last 30 years. Applicant's brother Nasir and Partner Ravindra to look after the said business along with the Applicant. Applicant has been providing various services in construction including providing services of skilled and unskilled labourers to other companies. Aforementioned No. - 6 SEUNG HWI, HER (Managing Director) YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS), which is a subsidiary company of the main company MS HUNDAI MOTOR\nKim Wansoo v. State of Uttar Pradesh & Ors. INDIA GROUP, had issued a work order to the Applicant on 15.06.2018 because the Applicant has been providing labourers to Korean company for long time. Therefore, on basis of Applicant's good will, aforementioned people sent work order on Applicant's mail ID, photo copy of which was sent to the Applicant at bis. house at Meerut by the aforementioned person) through their employee.",
+          "char_len": 1834
+        },
+        {
+          "uuid": "2c302fb7-6c4f-4c50-a006-edb2143263bc",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "5. Multifarious contentions have been raised, unsuccessfully, by the appellant to support his prayer for quashemnt of the subject FIR before the High Court. He reiterated such contentions before us, as well. ",
+          "char_len": 208
+        },
+        {
+          "uuid": "a033b267-d074-4718-98ae-0d59e459dca8",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "But before dealing with such contentions, as also the challenge against the impugned judgment it is only apposite to refer to the relevant recitals from the subject FIR, which read as follows: ",
+          "char_len": 193
+        },
+        {
+          "uuid": "60b20d21-b7b7-4bf3-935c-d1536c0351c3",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "-\n\"About all aforementioned people conniving with intention to cause loss to the Applicant and to make gain for themselves, hatching criminal conspiracy, committing cheating, fraud and. ",
+          "char_len": 186
+        },
+        {
+          "uuid": "ee75bd2f-4cbd-4fbb-a40e-80c4bbd1244e",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "forgery against the Applicant and misappropriating Applicant's money - Hon'ble Sir, This is to submit that Applicant Tahir, Partner M/s RT Construction, 202 B/9, Ground Floor, Thatwari Complex, Westend Road, Near Meerut Public School, Meerut ant, Meerut ha",
+          "char_len": 256
+        },
+        {
+          "uuid": "d512aaf5-39c3-46e0-bb31-2e0242369bbe",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "s been doing his) business from a long time. The Applicant has been doing business of construction for approximately the last 30 years. Applicant's brother Nasir and Partner Ravindra to look after the said business along with the Applicant. ",
+          "char_len": 241
+        },
+        {
+          "uuid": "8557b379-f7a0-4626-a4c0-b985f919945d",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Applicant has been providing various services in construction including providing services of skilled and unskilled labourers to other companies. Aforementioned No. ",
+          "char_len": 165
+        },
+        {
+          "uuid": "1c77950c-2d7c-4cfe-8a59-e7438a7773b5",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "- 6 SEUNG HWI, HER (Managing Director) YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS), which is a subsidiary company of the main company MS HUNDAI MOTOR\nKim Wansoo v. State of Uttar Pradesh & Ors. ",
+          "char_len": 202
+        },
+        {
+          "uuid": "f3b21c87-d394-4b41-9dd1-970880368e48",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "INDIA GROUP, had issued a work order to the Applicant on 15.06.2018 because the Applicant has been providing labourers to Korean company for long time. ",
+          "char_len": 152
+        },
+        {
+          "uuid": "640eb5c9-4cb7-4c43-8e24-b8740bbd7d54",
+          "level": "small",
+          "parent_uuid": "da39c817-a32e-4d7c-81fc-8e7eba71de79",
+          "unit_ids": [
+            "u034"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Therefore, on basis of Applicant's good will, aforementioned people sent work order on Applicant's mail ID, photo copy of which was sent to the Applicant at bis. house at Meerut by the aforementioned person) through their employee.",
+          "char_len": 231
+        },
+        {
+          "uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "[Quote continued, para 5] Applicant finalized final rates after discussing with all aforementioned persons and after the officers of aforementioned company agreed to it, contract was drafted in Meerut and work was assigned. Applicant's company provided labourers as per requirements of the aforementioned company from August 2018 till 2019, for which the Applicant made bills on time to time and gave to the aforementioned persons. The Bill was to the tune of approximately Rs 9 crore, of which the aforementioned company paid Rs.1,70,51,000/- to the Applicant from time to time. Thereafter, while misleading the Applicant, additional work to the tune of Rs 8,31,94,200/- was done. The Applicant gave good performance because the Applicant felt that it was a foreign company and India should not be maligned. After the work was completed, M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) issued cheques of approximately Rs.8,31,94,200/- in favour of Applicant's partnership firm, all of which were dishonoured. The Applicant complained to M/S HUNDAI MOTOR INDIA, which is the main company, on which M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) was summoned and a reconciliation was made not to file any case and now our other company. MS KOTEC AUTOMOTIVE SERVICE INDIA (P) LTD shall make payment to you because M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) had largest liability towards the Applicant, which was to the tune of approximately Rs 8,31,94,200/- aforementioned company M/S HUNDAI MOTOR INDIA settled payments of 16 persons along with the Applicant and while accepting its responsibility nominated M/S Khaan OTEC AUTOMOTIVE SERVICE INDIA (P) LTD, which is a part of aforementioned company, to handle moneys. Officers\nDigital Supreme Court Reports\nof aforementioned company agreed that now payment of only Rs. 7,67,30,826/- shall be done to Applicant, to which the Applicant agreed.",
+          "char_len": 1920
+        },
+        {
+          "uuid": "f67f6843-dbb9-4d11-a30b-75868336c4cf",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "[Quote continued, para 5] Applicant finalized final rates after discussing with all aforementioned persons and after the officers of aforementioned company agreed to it, contract was drafted in Meerut and work was assigned. ",
+          "char_len": 224
+        },
+        {
+          "uuid": "e77d9623-6c4c-418b-aa5d-c0f04733658d",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Applicant's company provided labourers as per requirements of the aforementioned company from August 2018 till 2019, for which the Applicant made bills on time to time and gave to the aforementioned persons. ",
+          "char_len": 208
+        },
+        {
+          "uuid": "2b8b60d2-eaa4-4d7a-9456-5b85c7b04080",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "The Bill was to the tune of approximately Rs 9 crore, of which the aforementioned company paid Rs.1,70,51,000/- to the Applicant from time to time. Thereafter, while misleading the Applicant, additional work to the tune of Rs 8,31,94,200/- was done. ",
+          "char_len": 250
+        },
+        {
+          "uuid": "90ade372-0945-4f48-91e4-4f2c0055cb11",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "The Applicant gave good performance because the Applicant felt that it was a foreign company and India should not be maligned. ",
+          "char_len": 127
+        },
+        {
+          "uuid": "077be87f-6821-495f-995a-81f5d6a197b9",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "After the work was completed, M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) issued cheques of approximately Rs.8,31,94,200/- in favour of Applicant's partnership firm, all of which were dishonoured. ",
+          "char_len": 209
+        },
+        {
+          "uuid": "73a09e1e-8359-49e6-ae78-f1ff4341dbb0",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "The Applicant complained to M/S HUNDAI MOTOR INDIA, which is the main company, on which M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) was summoned and a reconciliation was made not to file any case and now our other company. ",
+          "char_len": 235
+        },
+        {
+          "uuid": "6428bad8-c274-46b4-8f9d-e792c76a85e4",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "MS KOTEC AUTOMOTIVE SERVICE INDIA (P) LTD shall make payment to you because M/S YOU SEUNG SANG SA INDIA CONSTRUCTION PVT LTD (YSSS) had largest liability towards the Applicant, which was to the tune of approximately Rs 8,31,94,200/- aforementioned company ",
+          "char_len": 256
+        },
+        {
+          "uuid": "531614e5-e272-43c3-9827-7040211fec1b",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "M/S HUNDAI MOTOR INDIA settled payments of 16 persons along with the Applicant and while accepting its responsibility nominated M/S Khaan OTEC AUTOMOTIVE SERVICE INDIA (P) LTD, which is a part of aforementioned company, to handle moneys. ",
+          "char_len": 238
+        },
+        {
+          "uuid": "c0fdb53f-1c13-4039-bc79-3a5319182de7",
+          "level": "small",
+          "parent_uuid": "2797f651-676e-43cd-8d68-1b260b029de2",
+          "unit_ids": [
+            "u035"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Officers\nDigital Supreme Court Reports\nof aforementioned company agreed that now payment of only Rs. 7,67,30,826/- shall be done to Applicant, to which the Applicant agreed.",
+          "char_len": 173
+        },
+        {
+          "uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "[Quote continued, para 5] Of this, 40 per cent payment was to be done by the aforementioned company immediately and the remaining payment was to be made after two months. Officers of aforementioned companies reduced this reconciliation in writing and gave a copy of it to the Applicant and also gave two cheques of Rs. 61,38,446/- and Rs 2,45,53,864/- on 30.11.2019, of which cheque of Rs 61,38,446/- was encashed and the remaining cheque of Rs.2,45,53,864/- was dishonoured. The Applicant kept on visiting the aforementioned persons repeatedly but all aforementioned persons kept on giving excuses and avoiding the Applicant. Applicant and Applicant's brother Nasir went to the. office of aforementioned persons on 03.10.2019 to demand payment but the aforementioned persons misbehaved with Applicant, his brother and partner Ravindra Kumar, subjected them to obscenities and issued threat to kill them if they went there again. Also, there was no reply to several phone calls made. Applicant's brother Nasir Ali Khan kept on visiting the office of aforementioned persons for remaining amount but \"the aforementioned persons did not give any money to Applicant and his brother Nasir Ali Khan. Instead, on last visit to the office of aforementioned persons, aforementioned persons assaulted and abused Applicant's brother, as; result of which applicant's brother suffered serious trauma and because of which Applicant's brother Nasir Ali Khan passed away on 30.01.2020. Applicant has proof of acts 'of aforementioned persons in the form of documents in his safe custody, all of which are enclosed to the Application. All aforementioned persons have indulged in criminal conspiracy and forged documents through their company to commit cheating, fraud and misappropriation against Applicant-and other persons. Applicant has lodged complaint in aforementioned matter at Sadar Bazar Police Station but no action has been taken till this date.",
+          "char_len": 1938
+        },
+        {
+          "uuid": "323aba23-d9cf-4b94-8a33-5b7e3ac3b42e",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "[Quote continued, para 5] Of this, 40 per cent payment was to be done by the aforementioned company immediately and the remaining payment was to be made after two months. ",
+          "char_len": 171
+        },
+        {
+          "uuid": "eb5dd41c-f261-4eb0-ac3b-a0c11485fd7b",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Officers of aforementioned companies reduced this reconciliation in writing and gave a copy of it to the Applicant and also gave two cheques of Rs. ",
+          "char_len": 148
+        },
+        {
+          "uuid": "f420736b-1d55-4dea-a743-beae6f157b22",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "61,38,446/- and Rs 2,45,53,864/- on 30.11.2019, of which cheque of Rs 61,38,446/- was encashed and the remaining cheque of Rs.2,45,53,864/- was dishonoured. ",
+          "char_len": 157
+        },
+        {
+          "uuid": "6d6e7971-4bc9-4b1e-8d5a-2ee753ae7351",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "The Applicant kept on visiting the aforementioned persons repeatedly but all aforementioned persons kept on giving excuses and avoiding the Applicant. Applicant and Applicant's brother Nasir went to the. ",
+          "char_len": 204
+        },
+        {
+          "uuid": "79f9fc17-b52f-40bb-a62d-a763c0f4a8da",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "office of aforementioned persons on 03.10.2019 to demand payment but the aforementioned persons misbehaved with Applicant, his brother and partner Ravindra Kumar, subjected them to obscenities and issued threat to kill them if they went there again. ",
+          "char_len": 250
+        },
+        {
+          "uuid": "3572d1d3-1839-442e-868e-1c374e41f1be",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Also, there was no reply to several phone calls made. ",
+          "char_len": 54
+        },
+        {
+          "uuid": "3c28cd78-6bed-4943-9f0a-3b20b1cc0348",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Applicant's brother Nasir Ali Khan kept on visiting the office of aforementioned persons for remaining amount but \"the aforementioned persons did not give any money to Applicant and his brother Nasir Ali Khan. ",
+          "char_len": 210
+        },
+        {
+          "uuid": "ec52344e-6b8d-47bb-a5b8-d83944f5e520",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Instead, on last visit to the office of aforementioned persons, aforementioned persons assaulted and abused Applicant's brother, as; ",
+          "char_len": 133
+        },
+        {
+          "uuid": "f06f4812-2956-4ced-912d-6a7336d24ae0",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "result of which applicant's brother suffered serious trauma and because of which Applicant's brother Nasir Ali Khan passed away on 30.01.2020. ",
+          "char_len": 143
+        },
+        {
+          "uuid": "8dc2dbe2-0bd5-4abd-93bd-85a83a49e0de",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Applicant has proof of acts 'of aforementioned persons in the form of documents in his safe custody, all of which are enclosed to the Application. ",
+          "char_len": 147
+        },
+        {
+          "uuid": "1e941371-d1b5-4bd1-afeb-7dd6b03239a4",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "All aforementioned persons have indulged in criminal conspiracy and forged documents through their company to commit cheating, fraud and misappropriation against Applicant-and other persons. ",
+          "char_len": 191
+        },
+        {
+          "uuid": "1b781965-158e-4887-ae3f-43ebab69f3e7",
+          "level": "small",
+          "parent_uuid": "c7bebb9e-3530-4f10-aac0-9ed5e205e613",
+          "unit_ids": [
+            "u036"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "Applicant has lodged complaint in aforementioned matter at Sadar Bazar Police Station but no action has been taken till this date.",
+          "char_len": 130
+        },
+        {
+          "uuid": "c63adb5c-25b1-4b9d-9b8c-f5717270c8b7",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u037"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "[Quote continued, para 5] Therefore, request is being made to Hon'ble Sir to kindly order Officer In-Charge of Sadar Bazar Police Station to register case against aforementioned persons\nKim Wansoo v. State of Uttar Pradesh & Ors.\nunder aforementioned sections and take stringent legal action against them and to help the Applicant to recover aforementioned amount from the aforementioned persons.\"\n(underline supplied)",
+          "char_len": 418
+        },
+        {
+          "uuid": "d9c63a3f-db94-4dca-b275-16308d99667b",
+          "level": "small",
+          "parent_uuid": "c63adb5c-25b1-4b9d-9b8c-f5717270c8b7",
+          "unit_ids": [
+            "u037"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "[Quote continued, para 5] Therefore, request is being made to Hon'ble Sir to kindly order Officer In-Charge of Sadar Bazar Police Station to register case against aforementioned persons\nKim Wansoo v. State of Uttar Pradesh & Ors.\n",
+          "char_len": 230
+        },
+        {
+          "uuid": "dd046e83-70c3-4244-9f2f-6cad2224e2c0",
+          "level": "small",
+          "parent_uuid": "c63adb5c-25b1-4b9d-9b8c-f5717270c8b7",
+          "unit_ids": [
+            "u037"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "5",
+          "text": "under aforementioned sections and take stringent legal action against them and to help the Applicant to recover aforementioned amount from the aforementioned persons.\"\n(underline supplied)",
+          "char_len": 188
+        },
+        {
+          "uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "6. It is worthwhile to refer to some of the decisions of this Court in regard to the power of the High Court to quash criminal proceedings before considering the rival contentions with reference to the allegations made in the subject FIR, as extracted above. It is true that normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court under Section 482, Cr.P.C. But certainly, that does not mean that it could not be done only in invocation of the extraordinary power under Article 226 of the Constitution of India. This position was made clear by this Court in State of Haryana and Ors. v. Bhajan Lal and Ors. \\( ^{1} \\)  After considering the statutory provisions of Cr.P.C. and the earlier decisions of this Court, in the said decision this Court held that in the following categories of cases, the extraordinary power under Article 226 or the inherent power under Section 482, Cr. P.C. could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice. This Court went on to observe and hold that it might not be possible to lay down any precise, clearly defined and sufficiently channelised and inflexible guidelines or rigid formula and exhaustive list of myriad kinds of cases wherein such power should be exercised and encapsulate the following cases falling under such categories: -\n\"102. In the backdrop of the interpretation of the various relevant provisions of the Code under Chapter XIV and of the principles of law enunciated by this Court in a series of decisions relating to the exercise of the extraordinary power under Article 226 or the inherent powers under Section 482 of the Code which we have extracted and reproduced above, we give the following categories of cases by way of illustration wherein such power could be exercised either to prevent abuse of the process of any court or otherwise to secure the ends of justice,",
+          "char_len": 1979
+        },
+        {
+          "uuid": "e46c8f4a-6ddd-4dc9-bcc2-bcc303b60786",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "6. ",
+          "char_len": 3
+        },
+        {
+          "uuid": "04afefa5-180f-49c5-9d6e-ba8c8c48f631",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "It is worthwhile to refer to some of the decisions of this Court in regard to the power of the High Court to quash criminal proceedings before considering the rival contentions with reference to the allegations made in the subject FIR, as extracted above. ",
+          "char_len": 256
+        },
+        {
+          "uuid": "78ff484a-f4bf-4960-8be8-266178b1ff92",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "It is true that normally, quashing of criminal proceedings would be sought and would be done in exercise of the inherent power of the High Court under Section 482, Cr.P.C. ",
+          "char_len": 172
+        },
+        {
+          "uuid": "73967234-5325-4ec4-84a9-dc6ccf1cab34",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "But certainly, that does not mean that it could not be done only in invocation of the extraordinary power under Article 226 of the Constitution of India. This position was made clear by this Court in State of Haryana and Ors. v. Bhajan Lal and Ors. ",
+          "char_len": 249
+        },
+        {
+          "uuid": "97834f2b-402f-4a20-bcca-2a352df9a825",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "\\( ^{1} \\)  After considering the statutory provisions of Cr.P.C. ",
+          "char_len": 66
+        },
+        {
+          "uuid": "6cd79a52-ffd3-4e75-84ee-8dd49a9e916e",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "and the earlier decisions of this Court, in the said decision this Court held that in the following categories of cases, the extraordinary power under Article 226 or the inherent power under Section 482, Cr. P.C. ",
+          "char_len": 213
+        },
+        {
+          "uuid": "d21d5738-a3e9-48bc-975c-6d2869aa27d4",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "could be exercised by the High Court, either to prevent abuse of process of any Court or otherwise to secure the ends of justice. ",
+          "char_len": 130
+        },
+        {
+          "uuid": "2c77588d-7dc9-4180-b4b2-f40609ca271b",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "This Court went on to observe and hold that it might not be possible to lay down any precise, clearly defined and sufficiently channelised and inflexible guidelines or rigid formula and exhaustive list of myriad kinds of cases wherein such power should be ",
+          "char_len": 256
+        },
+        {
+          "uuid": "3b4c42e8-b0a9-48e6-b555-f20fcdb1b23f",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "exercised and encapsulate the following cases falling under such categories: -\n\"102. ",
+          "char_len": 85
+        },
+        {
+          "uuid": "e369b6b2-ce5e-49ab-9a8b-496343cdbfd8",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "In the backdrop of the interpretation of the various relevant provisions of the Code under Chapter XIV and of the principles of law enunciated by this Court in a series of decisions relating to the exercise of the extraordinary power under Article 226 or t",
+          "char_len": 256
+        },
+        {
+          "uuid": "6336734e-ee94-41ef-b832-2e80696610b0",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "he inherent powers under Section 482 of the Code which we have extracted and reproduced above, we give the following categories of cases by way of illustration wherein such power could be exercised either to prevent abuse of the process of any court or oth",
+          "char_len": 256
+        },
+        {
+          "uuid": "3f15caf1-acea-4e91-8b28-d9a7a73a8ae4",
+          "level": "small",
+          "parent_uuid": "cc8c8780-3961-487c-8414-19cfaf51d65f",
+          "unit_ids": [
+            "u038"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "6",
+          "text": "erwise to secure the ends of justice,",
+          "char_len": 37
+        },
+        {
+          "uuid": "0326307d-ce63-497d-ba18-8c5f6f35ded1",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u039"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "1990 INSC 363 : [1990] Supp. 3 SCR 259 : AIR 1992 SC 604;",
+          "char_len": 57
+        },
+        {
+          "uuid": "d518d214-5d35-4044-8e54-d34a97e162d4",
+          "level": "small",
+          "parent_uuid": "0326307d-ce63-497d-ba18-8c5f6f35ded1",
+          "unit_ids": [
+            "u039"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "1990 INSC 363 : [1990] Supp. 3 SCR 259 : AIR 1992 SC 604;",
+          "char_len": 57
+        },
+        {
+          "uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Digital Supreme Court Reports\nthough it may not be possible to lay down any precise, clearly defined and sufficiently channelised and inflexible guidelines or rigid formulae and to give an exhaustive list of myriad kinds of cases wherein such power should be exercised. (1) Where the allegations made in the first information report or the complaint, even if they are taken at their face value and accepted in their entirety do not prima facie constitute any offence or make out a case against the accused. (2) Where the allegations in the first information report and other materials, if any, accompanying the FIR do not disclose a cognizable offence, justifying an investigation by police officers under Section 156(1) of the Code except under an order of a Magistrate within the purview of Section 155(2) of the Code. (3) Where the uncontroverted allegations made in the FIR or complaint and the evidence collected in support of the same do not disclose the commission of any offence and make out a case against the accused. (4) Where, the allegations in the FIR do not constitute a cognizable offence but constitute only a non-cognizable offence, no investigation is permitted by a police officer without an order of a Magistrate as contemplated under Section 155(2) of the Code. (5) Where the allegations made in the FIR or complaint are so absurd and inherently improbable on the basis of which no prudent person can ever reach a just conclusion that there is sufficient ground for proceeding against the accused. (6) Where there is an express legal bar engrafted in any of the provisions of the Code or the concerned Act (under which a criminal proceeding is instituted) to the institution and continuance of the proceedings and/or where there is a specific provision in the Code or the concerned Act, providing efficacious redress for the grievance of the aggrieved party. Kim Wansoo v. State of Uttar Pradesh & Ors.",
+          "char_len": 1924
+        },
+        {
+          "uuid": "45b19ee1-44f4-43a8-9230-5e102508a766",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Digital Supreme Court Reports\nthough it may not be possible to lay down any precise, clearly defined and sufficiently channelised and inflexible guidelines or rigid formulae and to give an exhaustive list of myriad kinds of cases wherein such power should ",
+          "char_len": 256
+        },
+        {
+          "uuid": "b2252db6-c811-42ad-8c34-770be71a466d",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "be exercised. (1) Where the allegations made in the first information report or the complaint, even if they are taken at their face value and accepted in their entirety do not prima facie constitute any offence or make out a case against the accused. ",
+          "char_len": 251
+        },
+        {
+          "uuid": "f9d5be8f-7efe-4d84-8163-c168b1fb975b",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "(2) Where the allegations in the first information report and other materials, if any, accompanying the FIR do not disclose a cognizable offence, justifying an investigation by police officers under Section 156(1) of the Code except under an order of a Mag",
+          "char_len": 256
+        },
+        {
+          "uuid": "f87f05a0-2f6a-438e-b819-3c8b23dab9c8",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "istrate within the purview of Section 155(2) of the Code. ",
+          "char_len": 58
+        },
+        {
+          "uuid": "3c39987a-7d65-4fd4-902e-fa9b16a4f759",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "(3) Where the uncontroverted allegations made in the FIR or complaint and the evidence collected in support of the same do not disclose the commission of any offence and make out a case against the accused. ",
+          "char_len": 207
+        },
+        {
+          "uuid": "bdf5b47c-66b2-4604-9d63-a586e699f40b",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "(4) Where, the allegations in the FIR do not constitute a cognizable offence but constitute only a non-cognizable offence, no investigation is permitted by a police officer without an order of a Magistrate as contemplated under Section 155(2) of the Code. ",
+          "char_len": 256
+        },
+        {
+          "uuid": "e17d51d7-ce82-4eff-852b-fc3c0301bbcf",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "(5) Where the allegations made in the FIR or complaint are so absurd and inherently improbable on the basis of which no prudent person can ever reach a just conclusion that there is sufficient ground for proceeding against the accused. ",
+          "char_len": 236
+        },
+        {
+          "uuid": "47acc862-0233-46a0-9939-fedde6a07ad9",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "(6) Where there is an express legal bar engrafted in any of the provisions of the Code or the concerned Act (under which a criminal proceeding is instituted) to the institution and continuance of the proceedings and/or where there is a specific provision i",
+          "char_len": 256
+        },
+        {
+          "uuid": "a97328da-492d-4109-8886-6fdf30a1dbfe",
+          "level": "small",
+          "parent_uuid": "e2179722-c727-41d7-a129-9db1c1bf681f",
+          "unit_ids": [
+            "u040"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "n the Code or the concerned Act, providing efficacious redress for the grievance of the aggrieved party. Kim Wansoo v. State of Uttar Pradesh & Ors.",
+          "char_len": 148
+        },
+        {
+          "uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u041",
+            "u042",
+            "u043"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "[Quote continued] (7) Where a criminal proceeding is manifestly attended with mala fide and/or where the proceeding is maliciously instituted with an ulterior motive for wreaking vengeance on the accused and with a view to spite him due to private and personal grudge.\n\n7. The said position was reiterated by this Court in Pepsi Foods Ltd. and Anr. v. Special Judicial Magistrate and Ors. \\( ^{2} \\)  This Court held therein that the High Court could exercise its power of judicial review in criminal matters and it could exercise this power either under Article 226 of the Constitution or under Section 482, Cr. P.C. to prevent abuse of the process of the Court or to secure the ends of justice. Furthermore, it was held that exercise of that power would depend upon the facts and circumstances of each case.\n\n8. In regard to quashing of criminal proceedings at the investigation stage itself, this Court in Eastern Spg. Mills v. Rajiv Poddar, \\( ^{3} \\) held that the High Court could interfere with the investigation, if non-interference would result in miscarriage of justice.",
+          "char_len": 1080
+        },
+        {
+          "uuid": "a2371d1c-4ef8-4cfb-8d76-672327df7621",
+          "level": "small",
+          "parent_uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "unit_ids": [
+            "u041"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "[Quote continued] (7) Where a criminal proceeding is manifestly attended with mala fide and/or where the proceeding is maliciously instituted with an ulterior motive for wreaking vengeance on the accused and with a view to spite him due to private and pers",
+          "char_len": 256
+        },
+        {
+          "uuid": "2912af3a-653a-4d87-ac63-3edff109eec0",
+          "level": "small",
+          "parent_uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "unit_ids": [
+            "u041",
+            "u042"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "onal grudge.\n\n7. The said position was reiterated by this Court in Pepsi Foods Ltd. and Anr. v. Special Judicial Magistrate and Ors. ",
+          "char_len": 133
+        },
+        {
+          "uuid": "fa9ad675-f41c-451d-8c5c-1b2c55b0a668",
+          "level": "small",
+          "parent_uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "unit_ids": [
+            "u042"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "\\( ^{2} \\)  This Court held therein that the High Court could exercise its power of judicial review in criminal matters and it could exercise this power either under Article 226 of the Constitution or under Section 482, Cr. P.C. ",
+          "char_len": 229
+        },
+        {
+          "uuid": "b9d27839-6f23-4327-9cea-d6f8cb0b65fd",
+          "level": "small",
+          "parent_uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "unit_ids": [
+            "u042",
+            "u043"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "to prevent abuse of the process of the Court or to secure the ends of justice. Furthermore, it was held that exercise of that power would depend upon the facts and circumstances of each case.\n\n8. ",
+          "char_len": 196
+        },
+        {
+          "uuid": "0e78c51d-1ee6-4dfd-9fd3-508f26c195eb",
+          "level": "small",
+          "parent_uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "unit_ids": [
+            "u043"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "In regard to quashing of criminal proceedings at the investigation stage itself, this Court in Eastern Spg. Mills v. ",
+          "char_len": 117
+        },
+        {
+          "uuid": "b694d3fd-74bb-452e-9e95-ba6b50b68736",
+          "level": "small",
+          "parent_uuid": "781d92df-d9d4-49f6-8e32-ec043cd6d5e9",
+          "unit_ids": [
+            "u043"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "7 to 8",
+          "text": "Rajiv Poddar, \\( ^{3} \\) held that the High Court could interfere with the investigation, if non-interference would result in miscarriage of justice.",
+          "char_len": 149
+        },
+        {
+          "uuid": "4331d85d-3a86-4784-a4e1-027547dc4d43",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u044"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "9",
+          "text": "9. In State of A.P. v. Golconda Linga Swamy, \\( ^{4} \\) this Court again held that where an FIR did not disclose the commission of an offence without anything being added or subtracted from the recitals thereof, the said FIR could be quashed.",
+          "char_len": 242
+        },
+        {
+          "uuid": "02f5042c-3f16-48de-bfa0-5ec85b48e547",
+          "level": "small",
+          "parent_uuid": "4331d85d-3a86-4784-a4e1-027547dc4d43",
+          "unit_ids": [
+            "u044"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "9",
+          "text": "9. In State of A.P. v. Golconda Linga Swamy, \\( ^{4} \\) this Court again held that where an FIR did not disclose the commission of an offence without anything being added or subtracted from the recitals thereof, the said FIR could be quashed.",
+          "char_len": 242
+        },
+        {
+          "uuid": "240db115-e77e-440f-8c6b-79e5181e69da",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u045"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "10. We have already extracted the relevant recitals in the subject FIR. Despite our microscopic examination of the allegations raised thereunder, except some vague allegations, no specific allegation could be seen made against the appellant herein or against the company by name ‘HEC India LLP’ wherein he was the Project Manager. That apart, a scanning of the subject FIR would reveal that after making some allegations, the complainant viz., the 4 \\( ^{th} \\) respondent herein sought for registration of a case against the persons named therein, including the appellant herein to help the complainant/appellant herein to recover the amount mentioned therein. In this context, it is to be seen that the allegations therein would reveal that the complaint of committing default in payment",
+          "char_len": 789
+        },
+        {
+          "uuid": "21adbbfa-cc10-4771-8d8c-19c34d0e49e6",
+          "level": "small",
+          "parent_uuid": "240db115-e77e-440f-8c6b-79e5181e69da",
+          "unit_ids": [
+            "u045"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "10. We have already extracted the relevant recitals in the subject FIR. ",
+          "char_len": 72
+        },
+        {
+          "uuid": "d6dfc6f2-71d8-4a76-93ea-e0a684d2e656",
+          "level": "small",
+          "parent_uuid": "240db115-e77e-440f-8c6b-79e5181e69da",
+          "unit_ids": [
+            "u045"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "Despite our microscopic examination of the allegations raised thereunder, except some vague allegations, no specific allegation could be seen made against the appellant herein or against the company by name ‘HEC India LLP’ wherein he was the Project Manage",
+          "char_len": 256
+        },
+        {
+          "uuid": "438210ef-e5fe-471d-a0b1-59fa9b0ac7f6",
+          "level": "small",
+          "parent_uuid": "240db115-e77e-440f-8c6b-79e5181e69da",
+          "unit_ids": [
+            "u045"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "r. ",
+          "char_len": 3
+        },
+        {
+          "uuid": "18e629f5-dbbf-410e-a69b-907975faef9a",
+          "level": "small",
+          "parent_uuid": "240db115-e77e-440f-8c6b-79e5181e69da",
+          "unit_ids": [
+            "u045"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": "That apart, a scanning of the subject FIR would reveal that after making some allegations, the complainant viz., the 4 \\( ^{th} \\) respondent herein sought for registration of a case against the persons named therein, including the appellant herein to help",
+          "char_len": 256
+        },
+        {
+          "uuid": "5f33f3f1-2e49-4304-ad03-4afa1c43445e",
+          "level": "small",
+          "parent_uuid": "240db115-e77e-440f-8c6b-79e5181e69da",
+          "unit_ids": [
+            "u045"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "10",
+          "text": " the complainant/appellant herein to recover the amount mentioned therein. In this context, it is to be seen that the allegations therein would reveal that the complaint of committing default in payment",
+          "char_len": 202
+        },
+        {
+          "uuid": "922ca2e1-3e77-47ae-8326-c7ad0206a5b0",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u046",
+            "u047",
+            "u048"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "2 1997 INSC 714 : [1997] Supp. 5 SCR 12 : AIR 1998 SC 128;\n\n3 AIR 1985 SC 1668\n\n4 2004 INSC 404 : [2004] Supp. 3 SCR 147 : (2004) 6 SCC 522;",
+          "char_len": 140
+        },
+        {
+          "uuid": "ea4c2c0f-c36f-45c4-8650-1297f79687d1",
+          "level": "small",
+          "parent_uuid": "922ca2e1-3e77-47ae-8326-c7ad0206a5b0",
+          "unit_ids": [
+            "u046",
+            "u047",
+            "u048"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "2 1997 INSC 714 : [1997] Supp. 5 SCR 12 : AIR 1998 SC 128;\n\n3 AIR 1985 SC 1668\n\n4 2004 INSC 404 : [2004] Supp. 3 SCR 147 : (2004) 6 SCC 522;",
+          "char_len": 140
+        },
+        {
+          "uuid": "56e3e472-39a4-40ad-8025-beea06e38bed",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u049"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Digital Supreme Court Reports\nof an amount around Rs.9 Crores was not made against the appellant herein or against the company in which he was the Project Manager, whereas it was made against a different company/different companies.",
+          "char_len": 232
+        },
+        {
+          "uuid": "cb90e424-59ac-4467-8d22-e80b60364b79",
+          "level": "small",
+          "parent_uuid": "56e3e472-39a4-40ad-8025-beea06e38bed",
+          "unit_ids": [
+            "u049"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Digital Supreme Court Reports\nof an amount around Rs.9 Crores was not made against the appellant herein or against the company in which he was the Project Manager, whereas it was made against a different company/different companies.",
+          "char_len": 232
+        },
+        {
+          "uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "11. In the contextual situation, it is also relevant to refer to the decision of this Court in Mohammad Wajid and Another. v. State of U.P. and Anr., \\( ^{5} \\) whereunder this Court, in so far as it is relevant, held thus: -\n\"34......it will not be just enough for the Court to look into the averments made in the FIR/complaint alone for the purpose of ascertaining whether the necessary ingredients to constitute the alleged offence are disclosed or not. In frivolous or vexatious proceedings, the Court owes a duty to look into many other attending circumstances emerging from the record of the case over and above the averments and, if need be, with due care and circumspection try to read in between the lines. The Court while exercising its jurisdiction under Section 482 of the CrPC or Article 226 of the Constitution need not restrict itself only to the stage of a case but is empowered to take into account the overall circumstances leading to the initiation/registration of the case as well as the materials collected in the course of investigation....\"",
+          "char_len": 1063
+        },
+        {
+          "uuid": "5980e9b0-b7bb-493b-82de-663d5bed7e62",
+          "level": "small",
+          "parent_uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "11. In the contextual situation, it is also relevant to refer to the decision of this Court in Mohammad Wajid and Another. v. State of U.P. and Anr., \\( ^{5} \\) whereunder this Court, in so far as it is relevant, held thus: ",
+          "char_len": 224
+        },
+        {
+          "uuid": "63add760-717a-4a9d-9678-c5d3d872591b",
+          "level": "small",
+          "parent_uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "-\n\"34......it will not be just enough for the Court to look into the averments made in the FIR/complaint alone for the purpose of ascertaining whether the necessary ingredients to constitute the alleged offence are disclosed or not. ",
+          "char_len": 233
+        },
+        {
+          "uuid": "53c9bbfa-e91f-45a2-9317-4beacba84c1f",
+          "level": "small",
+          "parent_uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "In frivolous or vexatious proceedings, the Court owes a duty to look into many other attending circumstances emerging from the record of the case over and above the averments and, if need be, with due care and circumspection try to read in between the line",
+          "char_len": 256
+        },
+        {
+          "uuid": "ded763ad-c7ea-4f74-859e-eb858cf1bd9e",
+          "level": "small",
+          "parent_uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "s. ",
+          "char_len": 3
+        },
+        {
+          "uuid": "b64557eb-e4a6-4d00-ab6f-6e582bf05fa7",
+          "level": "small",
+          "parent_uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "The Court while exercising its jurisdiction under Section 482 of the CrPC or Article 226 of the Constitution need not restrict itself only to the stage of a case but is empowered to take into account the overall circumstances leading to the initiation/regi",
+          "char_len": 256
+        },
+        {
+          "uuid": "2e1df189-7740-4082-89ae-08d2ec95305e",
+          "level": "small",
+          "parent_uuid": "dd313cb3-143a-4c26-9c0e-33887c633080",
+          "unit_ids": [
+            "u050"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "11",
+          "text": "stration of the case as well as the materials collected in the course of investigation....\"",
+          "char_len": 91
+        },
+        {
+          "uuid": "48baf710-dd42-4f92-af27-6d60813165fc",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u051",
+            "u052"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "12. On judging the case on hand with reference to the allegations extracted hereinbefore, in the light of the decisions referred supra, we have absolutely no hesitation to hold that the High Court clearly erred in refusing to exercise the extraordinary power under Article 226 of the Constitution of India to quash the subject FIR No.64/2020 and all further proceedings in pursuance thereof, qua the appellant.\n\n13. A perusal of the subject FIR would reveal that the same did not disclose commission of offence(s) as alleged without anything being added to the recitals thereof. That apart, besides the vague allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant. In such circumstances, asking the appellant to stand the",
+          "char_len": 812
+        },
+        {
+          "uuid": "2aceaa45-5b53-41e5-b9e2-3c55324bc78e",
+          "level": "small",
+          "parent_uuid": "48baf710-dd42-4f92-af27-6d60813165fc",
+          "unit_ids": [
+            "u051"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "12. ",
+          "char_len": 4
+        },
+        {
+          "uuid": "120bc8ee-e971-415f-81f2-8eeee9ca749c",
+          "level": "small",
+          "parent_uuid": "48baf710-dd42-4f92-af27-6d60813165fc",
+          "unit_ids": [
+            "u051"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "On judging the case on hand with reference to the allegations extracted hereinbefore, in the light of the decisions referred supra, we have absolutely no hesitation to hold that the High Court clearly erred in refusing to exercise the extraordinary power u",
+          "char_len": 256
+        },
+        {
+          "uuid": "476173b7-abd5-4c5a-8e0e-0f5e5e7cebc8",
+          "level": "small",
+          "parent_uuid": "48baf710-dd42-4f92-af27-6d60813165fc",
+          "unit_ids": [
+            "u051",
+            "u052"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "nder Article 226 of the Constitution of India to quash the subject FIR No.64/2020 and all further proceedings in pursuance thereof, qua the appellant.\n\n13. ",
+          "char_len": 156
+        },
+        {
+          "uuid": "954ea164-7dc5-4b6d-93c8-3b78567a6b36",
+          "level": "small",
+          "parent_uuid": "48baf710-dd42-4f92-af27-6d60813165fc",
+          "unit_ids": [
+            "u052"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "A perusal of the subject FIR would reveal that the same did not disclose commission of offence(s) as alleged without anything being added to the recitals thereof. ",
+          "char_len": 163
+        },
+        {
+          "uuid": "a0636df6-840b-4143-b5fe-49fbb8d8d7b0",
+          "level": "small",
+          "parent_uuid": "48baf710-dd42-4f92-af27-6d60813165fc",
+          "unit_ids": [
+            "u052"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": "12 to 13",
+          "text": "That apart, besides the vague allegations, the rest of them, even if taken as true, would not disclose the commission of any offence and make out a case against, the appellant. In such circumstances, asking the appellant to stand the",
+          "char_len": 233
+        },
+        {
+          "uuid": "7d5e8b7b-3c4b-4a05-b0fa-6a834156ebfc",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u053"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "2023 INSC 683 : [2023] 11 SCR 313 : 2023 SCC Online SC 951;",
+          "char_len": 59
+        },
+        {
+          "uuid": "7cc03b85-d315-409f-9b77-e791c0b0ce16",
+          "level": "small",
+          "parent_uuid": "7d5e8b7b-3c4b-4a05-b0fa-6a834156ebfc",
+          "unit_ids": [
+            "u053"
+          ],
+          "zone": "Z1_CITATION_BLOCK",
+          "para_range": null,
+          "text": "2023 INSC 683 : [2023] 11 SCR 313 : 2023 SCC Online SC 951;",
+          "char_len": 59
+        },
+        {
+          "uuid": "7224078b-dc03-4ca2-bf07-4d041b5854c7",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u054",
+            "u055"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Kim Wansoo v. State of Uttar Pradesh & Ors.\n\ntrial will be nothing but an abuse of process of law and as such, non-interference by refusing to exercise the power to quash the FIR and further proceedings based thereon, would result in miscarriage of justice.",
+          "char_len": 257
+        },
+        {
+          "uuid": "e86da36d-058f-4303-87ab-50c24987b638",
+          "level": "small",
+          "parent_uuid": "7224078b-dc03-4ca2-bf07-4d041b5854c7",
+          "unit_ids": [
+            "u054"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "Kim Wansoo v. State of Uttar Pradesh & Ors.\n\n",
+          "char_len": 45
+        },
+        {
+          "uuid": "5be434fa-f8e8-4bcd-bd7f-92ea7c2bfaae",
+          "level": "small",
+          "parent_uuid": "7224078b-dc03-4ca2-bf07-4d041b5854c7",
+          "unit_ids": [
+            "u055"
+          ],
+          "zone": "Z12_BODY",
+          "para_range": null,
+          "text": "trial will be nothing but an abuse of process of law and as such, non-interference by refusing to exercise the power to quash the FIR and further proceedings based thereon, would result in miscarriage of justice.",
+          "char_len": 212
+        },
+        {
+          "uuid": "a9297903-4e7d-4092-a9b2-230d533494c9",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u056"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "14. In such circumstances, this appeal is liable to be allowed and resultantly it is allowed and the judgment dated 26.08.2020 in Criminal Misc. Writ Petition No.8063 of 2020 is set aside. As a necessary sequel, the subject FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut and all further proceedings pursuant thereto, qua the appellant stand quashed and set aside.",
+          "char_len": 390
+        },
+        {
+          "uuid": "9a6e5196-0349-4592-840b-35868cae2923",
+          "level": "small",
+          "parent_uuid": "a9297903-4e7d-4092-a9b2-230d533494c9",
+          "unit_ids": [
+            "u056"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "14. In such circumstances, this appeal is liable to be allowed and resultantly it is allowed and the judgment dated 26.08.2020 in Criminal Misc. Writ Petition No.8063 of 2020 is set aside. ",
+          "char_len": 189
+        },
+        {
+          "uuid": "5c5499e9-2376-4b32-a058-3d620120c56e",
+          "level": "small",
+          "parent_uuid": "a9297903-4e7d-4092-a9b2-230d533494c9",
+          "unit_ids": [
+            "u056"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "As a necessary sequel, the subject FIR No.64/2020 registered at Police Station, Sadar Bazar, District Meerut and all further proceedings pursuant thereto, qua the appellant stand quashed and set aside.",
+          "char_len": 201
+        },
+        {
+          "uuid": "cf19e155-47bc-42ad-9a58-539a0b27b444",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u057"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "15. Pending application(s), if any, shall stand dispose of.",
+          "char_len": 59
+        },
+        {
+          "uuid": "c686a4e1-4c84-4927-ac49-1984d67fd400",
+          "level": "small",
+          "parent_uuid": "cf19e155-47bc-42ad-9a58-539a0b27b444",
+          "unit_ids": [
+            "u057"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "15. Pending application(s), if any, shall stand dispose of.",
+          "char_len": 59
+        },
+        {
+          "uuid": "c1cf7828-3571-4b68-b3df-7589f2ef9523",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u058"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "Result of the case: Appeal allowed.",
+          "char_len": 35
+        },
+        {
+          "uuid": "12896e1e-ebad-4353-8c04-553a6fdd8c9b",
+          "level": "small",
+          "parent_uuid": "c1cf7828-3571-4b68-b3df-7589f2ef9523",
+          "unit_ids": [
+            "u058"
+          ],
+          "zone": "Z13_OPERATIVE",
+          "para_range": null,
+          "text": "Result of the case: Appeal allowed.",
+          "char_len": 35
+        },
+        {
+          "uuid": "146286eb-d79f-4c49-8229-678ce8fb0fb0",
+          "level": "big",
+          "parent_uuid": null,
+          "unit_ids": [
+            "u059"
+          ],
+          "zone": "Z14_BACK_MATTER",
+          "para_range": null,
+          "text": "\\( ^{†} \\) Headnotes prepared by: Nidhi Jain",
+          "char_len": 44
+        },
+        {
+          "uuid": "f263ea7d-b200-484d-b5e7-ad7adf3d50d1",
+          "level": "small",
+          "parent_uuid": "146286eb-d79f-4c49-8229-678ce8fb0fb0",
+          "unit_ids": [
+            "u059"
+          ],
+          "zone": "Z14_BACK_MATTER",
+          "para_range": null,
+          "text": "\\( ^{†} \\) Headnotes prepared by: Nidhi Jain",
+          "char_len": 44
+        }
+      ],
+      "verification": {
+        "coverage_pct": 100.0,
+        "invariant_failures": [
+          "V5",
+          "V10"
+        ],
+        "confidence": 0.8,
+        "review_required": true
+      },
+      "engine_version": "0.1.1-dev",
+      "lexicon_version": "0.1.1-dev"
+    }
+  ],
+  "lexicon_version": "0.1.1-dev",
+  "org_id": "lks",
+  "status": "SucceededWithReview"
+}
